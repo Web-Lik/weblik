@@ -1,0 +1,83 @@
+/* ============================================================================
+   WEB LIK — TOKENS
+   Nuit de Fès (indigo profond), papier os, un seul accent : le safran.
+   Titres : Bricolage Grotesque · Italique : Fraunces · Texte : Instrument Sans
+   Arabe : Cairo (titres), IBM Plex Sans Arabic (texte) · Labels : IBM Plex Mono
+   ========================================================================== */
+
+:root {
+  /* Couleurs — monde sombre */
+  --ink: #0c1322;
+  --ink-2: #111a2c;
+  --ink-3: #18233a;
+  --on-ink: #f4f0e8;
+  --on-ink-soft: rgba(244, 240, 232, 0.76);
+  --on-ink-muted: rgba(244, 240, 232, 0.6);
+
+  /* Couleurs — bloc papier (contact, pied de page) */
+  --paper: #f2eee6;
+  --paper-2: #e6e1d6;
+  --on-paper: #10182a;
+  --on-paper-soft: #3d475d;
+  --on-paper-muted: #59627a;
+
+  /* Accent unique : le safran */
+  --safran: #ffb224;
+  --safran-hover: #ffc251;
+  --safran-deep: #8f5000; /* même accent, lisible sur papier */
+
+  /* Filets */
+  --line: rgba(244, 240, 232, 0.14);
+  --line-strong: rgba(244, 240, 232, 0.3);
+  --line-paper: rgba(16, 24, 42, 0.14);
+  --line-paper-strong: rgba(16, 24, 42, 0.32);
+
+  /* Sens du dégradé du motif zellige (retourné en RTL plus bas) */
+  --pattern-fade: to right;
+
+  /* Typographie */
+  --font-display: 'Bricolage Grotesque Variable', 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Courier New', monospace;
+  --font-ar-display: 'Cairo', 'IBM Plex Sans Arabic', 'Segoe UI', sans-serif;
+  --font-ar-sans: 'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', sans-serif;
+
+  --text-hero: clamp(2.4rem, 5.6vw + 0.9rem, 7rem);
+  --text-h2: clamp(2.125rem, 3.4vw + 1rem, 4.25rem);
+  --text-lead: clamp(1.0625rem, 0.9vw + 0.75rem, 1.25rem);
+  --text-label: 0.75rem;
+
+  /* Espacements — grille de 8 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --container: 1320px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --section-pad: clamp(4.5rem, 8vw, 8rem);
+  --header-h: 64px;
+
+  /* Mouvement — personnalité Premium, retenue */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[dir='rtl'] {
+  --pattern-fade: to left;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 80px;
+  }
+}
