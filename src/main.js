@@ -121,7 +121,7 @@ function renderHeader() {
   <a class="skip" href="#contenu">${esc(t(UI.skip))}</a>
   <header class="header" id="haut">
     <div class="container header__inner">
-      <a class="brand" href="#haut" aria-label="${esc(t(UI.brandAria))}">
+      <a class="brand" href="#" aria-label="${esc(t(UI.brandAria))}">
         <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg.png" />
         <span class="brand__word" dir="ltr">Web Lik</span>
       </a>
@@ -407,7 +407,7 @@ function renderFooter() {
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a class="footer__mark" href="#haut" aria-label="${esc(t(UI.brandAria))}">
+          <a class="footer__mark" href="#" aria-label="${esc(t(UI.brandAria))}">
             <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg.png" />
             <span dir="ltr">Web Lik</span>
           </a>
@@ -622,6 +622,12 @@ document.addEventListener('click', (event) => {
 
   if (target.closest('.menu a')) {
     setMenu(false);
+  }
+
+  const brandLink = target.closest('.brand, .footer__mark');
+  if (brandLink) {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
   }
 });
 
