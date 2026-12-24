@@ -17,8 +17,6 @@ import '@fontsource/ibm-plex-sans-arabic/arabic-500.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
 import './tokens.css';
 import './style.css';
-import logoColorRaw from './logo-color.svg?raw';
-import logoWhiteRaw from './logo-white.svg?raw';
 
 import { initLang, getLang, setLang, t } from './lang.js';
 import { SITE, UI, HERO, WORKS, PROJECTS, SERVICES, METRICS, PROCESS, CONTACT, FOOTER } from './data.js';
@@ -124,7 +122,7 @@ function renderHeader() {
   <header class="header" id="haut">
     <div class="container header__inner">
       <a class="brand" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-        ${logoColorRaw.replace('<svg ', '<svg class="logo" ')}
+        <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo.png" />
         <span class="brand__word" dir="ltr">Web Lik</span>
       </a>
       <nav class="nav" aria-label="${esc(t(UI.navAria))}">
@@ -410,7 +408,7 @@ function renderFooter() {
       <div class="footer__grid">
         <div class="footer__brand">
           <a class="footer__mark" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-            ${logoWhiteRaw.replace('<svg ', '<svg class="logo" ')}
+            <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo.png" />
             <span dir="ltr">Web Lik</span>
           </a>
           <p class="footer__desc">${esc(t(FOOTER.desc))}</p>
