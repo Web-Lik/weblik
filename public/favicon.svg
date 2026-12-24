@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#0A0A0A"/>
-  <rect x="8" y="8" width="10" height="10" fill="#FF5733"/>
-  <text x="30" y="46" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-2" fill="#FAFAF7">W</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <polygon points="96.00,50.00 68.48,42.35 68.48,57.65" fill="#1D3A9E"/>
+  <polygon points="82.53,82.53 68.48,57.65 57.65,68.48" fill="#4C6FD0"/>
+  <polygon points="50.00,96.00 57.65,68.48 42.35,68.48" fill="#1D3A9E"/>
+  <polygon points="17.47,82.53 42.35,68.48 31.52,57.65" fill="#4C6FD0"/>
+  <polygon points="4.00,50.00 31.52,57.65 31.52,42.35" fill="#1D3A9E"/>
+  <polygon points="17.47,17.47 31.52,42.35 42.35,31.52" fill="#4C6FD0"/>
+  <polygon points="50.00,4.00 42.35,31.52 57.65,31.52" fill="#1D3A9E"/>
+  <polygon points="82.53,17.47 57.65,31.52 68.48,42.35" fill="#4C6FD0"/>
+  <polygon points="67.00,50.00 62.02,62.02 50.00,67.00 37.98,62.02 33.00,50.00 37.98,37.98 50.00,33.00 62.02,37.98" fill="#101733"/>
+  <polygon points="40,34 40,56 54,44" fill="#F2B233"/>
 </svg>

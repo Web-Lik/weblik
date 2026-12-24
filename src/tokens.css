@@ -1,10 +1,10 @@
-/* ============================================================================
+/* ==========================================================================
    WEB LIK — TOKENS
-   Identité éditoriale monochrome : blanc cassé, encre, un seul accent orange.
-   Titres et texte : Satoshi (Indian Type Foundry, licence libre Fontshare).
-   Labels, index, chiffres : JetBrains Mono (SIL OFL).
-   Arabe : Cairo (titres), IBM Plex Sans Arabic (texte).
-   Base 8 px pour tout espacement.
+   Brand identity: Zellige blue #1D3A9E, Saffron #F2B233, Zellige green #0E6B57,
+   Night ink #101733. Page background warm off-white #FAFAF7, surface #F1F1ED.
+   Type: Bricolage Grotesque (Latin display/wordmark) + Reem Kufi (Arabic
+   headings). Body: Satoshi. Labels: JetBrains Mono. Arabic body: IBM Plex Sans
+   Arabic. Base 8 px for all spacing.
    ========================================================================== */
 
 @font-face {
@@ -37,33 +37,39 @@
 }
 
 :root {
-  /* Couleurs de base */
-  --carbon: #0a0a0a;
+  /* Brand colours */
+  --night-ink: #101733;
+  --night-ink-2: #161f3c;
+  --zellige-blue: #1d3a9e;
+  --zellige-blue-light: #4c6fd0;
+  --saffron: #f2b233;
+  --saffron-hover: #f5c04a;
+  --zellige-green: #0e6b57;
   --soft-white: #fafaf7;
   --light-grey: #f1f1ed;
   --neutral-grey: #d8d8d2;
   --dark-grey: #686864;
-  --signal-orange: #ff5733;
-  --orange-hover: #ff7455;
-  --orange-ink: #c2350f; /* même accent, lisible sur fond clair */
+  --control-bd: #8e8e88;
 
   /* Rôles (thème clair) */
   --bg: var(--soft-white);
   --surface: var(--light-grey);
-  --fg: var(--carbon);
+  --fg: var(--night-ink);
   --fg-muted: var(--dark-grey);
   --rule: var(--neutral-grey);
   --rule-soft: #e4e4df;
-  --control-bd: #8e8e88;
-  --accent: var(--signal-orange);
-  --accent-ink: var(--orange-ink);
-  --focus: var(--orange-ink);
+  --accent: var(--saffron);
+  --accent-ink: var(--night-ink); /* texte sur safran */
+  --focus: var(--zellige-blue);
+  --secondary: var(--zellige-blue);
+  --secondary-hover: var(--zellige-blue-light);
 
   /* Typographie */
   --font-sans: 'Satoshi', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Satoshi', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-ar-display: 'Cairo', 'IBM Plex Sans Arabic', 'Helvetica Neue', sans-serif;
-  --font-ar-sans: 'IBM Plex Sans Arabic', 'Cairo', 'Helvetica Neue', sans-serif;
+  --font-ar-display: 'Reem Kufi', 'IBM Plex Sans Arabic', 'Helvetica Neue', sans-serif;
+  --font-ar-sans: 'IBM Plex Sans Arabic', 'Reem Kufi', 'Helvetica Neue', sans-serif;
 
   --fs-display: clamp(2.5rem, 5vw, 4.5rem);
   --fs-h2: clamp(2rem, 4.4vw, 3.75rem);

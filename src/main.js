@@ -9,13 +9,16 @@
 
 import '@fontsource/jetbrains-mono/latin-400.css';
 import '@fontsource/jetbrains-mono/latin-500.css';
-import '@fontsource/cairo/arabic-700.css';
-import '@fontsource/cairo/arabic-900.css';
+import '@fontsource/bricolage-grotesque/latin-700.css';
+import '@fontsource/bricolage-grotesque/latin-800.css';
+import '@fontsource/reem-kufi/arabic-700.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-500.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
 import './tokens.css';
 import './style.css';
+import logoColorRaw from './logo-color.svg?raw';
+import logoWhiteRaw from './logo-white.svg?raw';
 
 import { initLang, getLang, setLang, t } from './lang.js';
 import { SITE, UI, HERO, WORKS, PROJECTS, SERVICES, METRICS, PROCESS, CONTACT, FOOTER } from './data.js';
@@ -36,6 +39,7 @@ const ICON = {
   menu: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
   close:
     '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+  logo: null,
 };
 
 /* ============================================================================
@@ -120,7 +124,8 @@ function renderHeader() {
   <header class="header" id="haut">
     <div class="container header__inner">
       <a class="brand" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-        <span class="brand__word" dir="ltr">Web Lik</span><span class="brand__dot" aria-hidden="true"></span>
+        ${logoColorRaw.replace('<svg ', '<svg class="logo" ')}
+        <span class="brand__word" dir="ltr">Web Lik</span>
       </a>
       <nav class="nav" aria-label="${esc(t(UI.navAria))}">
         <ul class="nav__list">${nav}</ul>
@@ -405,7 +410,8 @@ function renderFooter() {
       <div class="footer__grid">
         <div class="footer__brand">
           <a class="footer__mark" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-            <span dir="ltr">Web Lik</span><span class="brand__dot" aria-hidden="true"></span>
+            ${logoWhiteRaw.replace('<svg ', '<svg class="logo" ')}
+            <span dir="ltr">Web Lik</span>
           </a>
           <p class="footer__desc">${esc(t(FOOTER.desc))}</p>
         </div>
