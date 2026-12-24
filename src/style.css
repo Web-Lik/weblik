@@ -428,6 +428,8 @@ h2 {
 .footer__mark .logo {
   width: 40px;
   height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
 }
 
 .nav {
