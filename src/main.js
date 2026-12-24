@@ -122,7 +122,7 @@ function renderHeader() {
   <header class="header" id="haut">
     <div class="container header__inner">
       <a class="brand" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-        <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo.png" />
+        <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg.png" />
         <span class="brand__word" dir="ltr">Web Lik</span>
       </a>
       <nav class="nav" aria-label="${esc(t(UI.navAria))}">
@@ -408,7 +408,7 @@ function renderFooter() {
       <div class="footer__grid">
         <div class="footer__brand">
           <a class="footer__mark" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-            <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo.png" />
+            <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg.png" />
             <span dir="ltr">Web Lik</span>
           </a>
           <p class="footer__desc">${esc(t(FOOTER.desc))}</p>
