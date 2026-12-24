@@ -13,64 +13,81 @@ export const SITE = {
 
 export const UI = {
   title: {
-    fr: 'Web Lik — Studio web au Maroc · Sites vitrines et boutiques en ligne',
-    ar: 'Web Lik — استوديو ويب في المغرب · مواقع تعريفية ومتاجر إلكترونية',
+    fr: 'Web Lik · Agence de design web à Fès · Sites vitrines et one-page',
+    ar: 'Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية وصفحات واحدة',
   },
   description: {
-    fr: 'Web Lik est un studio web marocain. Nous faisons des sites vitrines et des boutiques en ligne avec commande WhatsApp. Trois sites sont en ligne : Food Outlaws, Niya Parfum et Dar Jellaba.',
-    ar: 'Web Lik استوديو ويب مغربي. نصنع مواقع تعريفية ومتاجر إلكترونية مع الطلب عبر واتساب. ثلاثة مواقع متاحة الآن: Food Outlaws وNiya Parfum وDar Jellaba.',
+    fr: 'Web Lik est une agence de design web à Fès. Sites vitrines, one-page et refontes, en français et en arabe. Trois maquettes sont en ligne : Food Outlaws, Niya Parfum et Dar Jellaba.',
+    ar: 'Web Lik وكالة تصميم مواقع في فاس. مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. ثلاث نماذج متاحة الآن: Food Outlaws وNiya Parfum وDar Jellaba.',
   },
   skip: { fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى' },
-  brandAria: { fr: 'Web Lik — retour en haut de page', ar: 'Web Lik — العودة إلى أعلى الصفحة' },
+  brandAria: { fr: 'Web Lik, retour en haut de page', ar: 'Web Lik، العودة إلى أعلى الصفحة' },
   navAria: { fr: 'Navigation principale', ar: 'التنقل الرئيسي' },
-  nav: [
-    { href: '#travaux', label: { fr: 'Travaux', ar: 'أعمالنا' } },
-    { href: '#services', label: { fr: 'Services', ar: 'الخدمات' } },
-    { href: '#contact', label: { fr: 'Contact', ar: 'تواصل معنا' } },
-  ],
-  langAria: { fr: 'Choisir la langue', ar: 'اختيار اللغة' },
   menuOpen: { fr: 'Ouvrir le menu', ar: 'فتح القائمة' },
   menuClose: { fr: 'Fermer le menu', ar: 'إغلاق القائمة' },
   menuAria: { fr: 'Menu de navigation', ar: 'قائمة التنقل' },
-  cta: { fr: 'Nous écrire', ar: 'راسلونا' },
+  menuSections: { fr: 'Sections', ar: 'الأقسام' },
+  langAria: { fr: 'Choisir la langue', ar: 'اختيار اللغة' },
+  langFr: { fr: 'Français', ar: 'الفرنسية' },
+  langAr: { fr: 'العربية', ar: 'العربية' },
+  cta: { fr: 'Démarrer un projet', ar: 'ابدأ مشروعك' },
   newTab: { fr: 'nouvel onglet', ar: 'نافذة جديدة' },
+  stripLeft: { fr: 'Fès · Maroc', ar: 'فاس · المغرب' },
+  stripRight: { fr: 'Sites web uniquement', ar: 'مواقع ويب فقط' },
+  nav: [
+    { href: '#maquettes', label: { fr: 'Maquettes', ar: 'النماذج' } },
+    { href: '#services', label: { fr: "Ce qu'on fait", ar: 'خدماتنا' } },
+    { href: '#methode', label: { fr: 'Méthode', ar: 'طريقتنا' } },
+    { href: '#contact', label: { fr: 'Contact', ar: 'تواصل معنا' } },
+  ],
 };
 
 export const HERO = {
-  label: { fr: 'Studio web · Maroc', ar: 'استوديو ويب · المغرب' },
-  titleA: { fr: 'On fait des sites.', ar: 'نصنع المواقع.' },
-  titleB: { fr: 'Rien d’autre.', ar: 'لا شيء غير ذلك.' },
-  lead: {
-    fr: 'Sites vitrines et boutiques en ligne pour les marques marocaines. Trois exemples sont déjà en ligne : ouvrez-les, cliquez, commandez.',
-    ar: 'مواقع تعريفية ومتاجر إلكترونية للعلامات المغربية. ثلاثة نماذج متاحة الآن على الإنترنت: افتحوها، جرّبوها، واطلبوا منها.',
+  label: { fr: 'Agence web · Fès · Maroc', ar: 'وكالة ويب · فاس · المغرب' },
+  aside: { fr: 'Trois maquettes en ligne', ar: 'ثلاثة نماذج على الإنترنت' },
+  title: {
+    fr: ['Des sites web', 'qui font vendre.'],
+    ar: ['مواقع ويب', 'تجعل الزوار يشترون.'],
   },
-  cta: { fr: 'Voir les travaux', ar: 'شاهد أعمالنا' },
-  facts: [
-    { fr: 'Sites vitrines & boutiques', ar: 'مواقع تعريفية ومتاجر' },
-    { fr: 'Français · العربية', ar: 'الفرنسية · العربية' },
-    { fr: 'Commande sur WhatsApp', ar: 'الطلب عبر واتساب' },
+  lead: {
+    fr: 'Web Lik dessine et développe des sites vitrines pour les entreprises marocaines. Un design soigné, un code rapide, et un site qui donne envie de vous contacter.',
+    ar: 'تصمّم Web Lik وتطوّر مواقع تعريفية للمقاولات المغربية. تصميم متقن، كود سريع، وموقع يدفع الزائر إلى التواصل معكم.',
+  },
+  ctaPrimary: { fr: 'Démarrer un projet', ar: 'ابدأ مشروعك' },
+  ctaSecondary: { fr: 'Voir les maquettes', ar: 'شاهد النماذج' },
+  proof: [
+    { fr: 'Sites vitrines', ar: 'مواقع تعريفية' },
+    { fr: 'One-page', ar: 'صفحة واحدة' },
+    { fr: 'Refonte', ar: 'إعادة تصميم' },
   ],
+  montageAria: { fr: 'Trois sites conçus par Web Lik', ar: 'ثلاثة مواقع من تصميم Web Lik' },
+  montageNote: { fr: 'Sites de démonstration', ar: 'مواقع تجريبية' },
 };
 
 export const WORKS = {
   num: '01',
-  label: { fr: 'Les travaux', ar: 'الأعمال' },
-  title: { fr: 'Trois marques, trois sites en ligne.', ar: 'ثلاث علامات، ثلاثة مواقع على الإنترنت.' },
+  label: { fr: 'Nos maquettes', ar: 'نماذجنا' },
+  title: {
+    fr: ['Trois sites en ligne,', 'à visiter.'],
+    ar: ['ثلاثة مواقع على الإنترنت،', 'زوروها.'],
+  },
   intro: {
-    fr: 'Chaque projet ci-dessous est un vrai site, en ligne aujourd’hui. Cliquez sur l’image ou sur « Voir le site ». Tout s’ouvre dans un nouvel onglet.',
-    ar: 'كل مشروع أدناه موقع حقيقي متاح الآن. اضغطوا على الصورة أو على «زيارة الموقع»: كل شيء يُفتح في نافذة جديدة.',
+    fr: 'Chaque maquette est un vrai site, en ligne aujourd’hui. Ouvrez-les sur votre téléphone : chaque lien mène au site réel, pas à une capture.',
+    ar: 'كل نموذج موقع حقيقي متاح الآن. افتحوه على هواتفكم: كل رابط يؤدي إلى الموقع نفسه، لا إلى صورة.',
   },
   link: { fr: 'Voir le site', ar: 'زيارة الموقع' },
 };
 
 /* Le projet le plus marquant d'abord. Les images sont de vraies captures
-   des sites en ligne (Chromium, 1440 px de large). */
+   des sites en ligne (Chromium, 1440 px de large). `cap` est la légende
+   affichée sur la capture dans le hero. */
 export const PROJECTS = [
   {
     id: 'food-outlaws',
     num: '01',
     name: 'Food Outlaws',
     tag: { fr: 'Restaurant', ar: 'مطعم' },
+    cap: { fr: 'Site restaurant · Food Outlaws', ar: 'موقع مطعم · Food Outlaws' },
     brand: { fr: 'Restaurant street-food à Fès.', ar: 'مطعم أكل شارع في فاس.' },
     url: 'https://food-outlaws.vercel.app',
     display: 'food-outlaws.vercel.app',
@@ -98,6 +115,7 @@ export const PROJECTS = [
     num: '02',
     name: 'Niya Parfum',
     tag: { fr: 'Parfumerie', ar: 'عطور' },
+    cap: { fr: 'Site parfumerie · Niya Parfum', ar: 'موقع عطور · Niya Parfum' },
     brand: { fr: 'Maison de parfum artisanale à Meknès.', ar: 'دار عطور تقليدية في مكناس.' },
     url: 'https://niya-parfum.vercel.app',
     display: 'niya-parfum.vercel.app',
@@ -121,6 +139,7 @@ export const PROJECTS = [
     num: '03',
     name: 'Dar Jellaba',
     tag: { fr: 'Mode', ar: 'أزياء' },
+    cap: { fr: 'Site vitrine · Dar Jellaba', ar: 'موقع تعريفي · Dar Jellaba' },
     brand: { fr: 'Boutique de djellabas marocaines.', ar: 'متجر جلابات مغربية.' },
     url: 'https://dar-jellaba.vercel.app',
     display: 'dar-jellaba.vercel.app',
@@ -143,91 +162,255 @@ export const PROJECTS = [
 
 export const SERVICES = {
   num: '02',
-  label: { fr: 'Les services', ar: 'الخدمات' },
-  title: { fr: 'Ce qu’on construit.', ar: 'ما نبنيه.' },
-  intro: {
-    fr: 'On fait des sites, et seulement des sites. Pas de logos, pas de gestion de réseaux sociaux.',
-    ar: 'نصنع مواقع، وفقط. لا شعارات، ولا إدارة لحسابات التواصل الاجتماعي.',
+  label: { fr: "Ce qu'on fait", ar: 'ما نقدّمه' },
+  title: {
+    fr: ['Des sites web,', "rien d'autre."],
+    ar: ['مواقع ويب،', 'لا شيء غيرها.'],
   },
+  intro: {
+    fr: 'Pas de logo, pas de réseaux sociaux, pas de publicité. On fait une seule chose, et on la fait bien : votre site.',
+    ar: 'لا شعارات، ولا إدارة لحسابات التواصل، ولا إعلانات. ننجز شيئاً واحداً ونتقنه: موقعكم.',
+  },
+  go: { fr: 'Parlons-en', ar: 'لنتحدث عن مشروعكم' },
   items: [
     {
       num: '01',
+      opt: 'vitrine',
       title: { fr: 'Site vitrine', ar: 'موقع تعريفي' },
       text: {
-        fr: 'Votre marque, vos produits, votre adresse et vos horaires. Un site rapide, lisible sur téléphone, qui donne envie de vous appeler ou de passer.',
-        ar: 'علامتكم، منتجاتكم، عنوانكم وأوقات العمل. موقع سريع وواضح على الهاتف، يدفع الزائر إلى الاتصال بكم أو زيارتكم.',
+        fr: 'Votre activité, vos produits, votre adresse. Un site clair qui présente l’essentiel et met le visiteur sur la bonne route.',
+        ar: 'نشاطكم، منتجاتكم، عنوانكم. موقع واضح يعرض الأساسي ويوجّه الزائر إلى الخطوة التالية.',
       },
+      tags: { fr: 'Présentation · Catalogue · Contact', ar: 'تعريف · منتجات · تواصل' },
     },
     {
       num: '02',
-      title: { fr: 'Boutique en ligne avec commande WhatsApp', ar: 'متجر إلكتروني مع الطلب عبر واتساب' },
+      opt: 'onepage',
+      title: { fr: 'One-page', ar: 'صفحة واحدة' },
       text: {
-        fr: 'Vos produits avec leurs photos, leurs prix et leurs tailles. Le client remplit son panier, et la commande arrive dans votre WhatsApp, prête à confirmer.',
-        ar: 'منتجاتكم بصورها وأسعارها ومقاساتها. يملأ الزبون سلته، ويصلكم الطلب مباشرة على واتساب، جاهزاً للتأكيد.',
+        fr: 'Une seule page, bien construite : promesse, services, preuves, contact. Idéale pour lancer une activité ou une offre précise.',
+        ar: 'صفحة واحدة مبنية بعناية: الوعد، الخدمات، الأدلة، والتواصل. مناسبة لإطلاق نشاط أو عرض محدد.',
       },
+      tags: { fr: 'Une page · Sections claires · Contact', ar: 'صفحة واحدة · أقسام واضحة · تواصل' },
     },
     {
       num: '03',
-      title: { fr: 'Refonte et site multilingue FR / AR', ar: 'إعادة التصميم وموقع متعدد اللغات FR / AR' },
+      opt: 'refonte',
+      title: { fr: 'Refonte de site', ar: 'إعادة تصميم الموقع' },
       text: {
-        fr: 'Un site qui a vieilli ? On le refait proprement. On passe aussi votre site en français et en arabe, avec le bon sens de lecture, de droite à gauche.',
-        ar: 'موقعكم أصبح قديماً؟ نعيد بناءه من جديد. نحوّل موقعكم أيضاً إلى الفرنسية والعربية، باتجاه قراءة صحيح من اليمين إلى اليسار.',
+        fr: 'Votre site a vieilli ou rame ? On garde le contenu utile, on refait le design, la structure et le code.',
+        ar: 'موقعكم قديم أو بطيء؟ نحتفظ بالمحتوى المفيد ونعيد التصميم والبنية والكود.',
+      },
+      tags: { fr: 'Audit · Nouveau design · Migration', ar: 'تشخيص · تصميم جديد · نقل' },
+    },
+    {
+      num: '04',
+      opt: 'optimisation',
+      title: { fr: 'Responsive', ar: 'تصميم متجاوب' },
+      text: {
+        fr: 'Pensé d’abord pour le téléphone. Chaque page reste lisible, rapide et facile à utiliser sur mobile, tablette et ordinateur.',
+        ar: 'مصمّم للهاتف أولاً. كل صفحة تبقى واضحة وسريعة وسهلة الاستعمال على الهاتف واللوحة والحاسوب.',
+      },
+      tags: { fr: 'Mobile · Tablette · Bureau', ar: 'هاتف · لوحة · حاسوب' },
+    },
+    {
+      num: '05',
+      opt: 'optimisation',
+      title: { fr: 'Performance', ar: 'الأداء' },
+      text: {
+        fr: 'Pages légères, images optimisées, code propre. Le site s’ouvre vite, même avec une connexion moyenne.',
+        ar: 'صفحات خفيفة، صور محسّنة، كود نظيف. الموقع يفتح بسرعة حتى مع اتصال متوسط.',
+      },
+      tags: { fr: 'Vitesse · Images · Code', ar: 'سرعة · صور · كود' },
+    },
+    {
+      num: '06',
+      opt: 'optimisation',
+      title: { fr: 'SEO de base', ar: 'أساسيات SEO' },
+      text: {
+        fr: 'Titres, descriptions, structure propre et fiche Google. Les bases pour être trouvé quand on cherche votre nom ou votre ville.',
+        ar: 'عناوين، أوصاف، بنية سليمة وبطاقة Google. الأساسيات لتجدكم الناس عند البحث عن اسمكم أو مدينتكم.',
+      },
+      tags: { fr: 'Titres · Structure · Google', ar: 'عناوين · بنية · Google' },
+    },
+  ],
+};
+
+export const METRICS = {
+  num: '03',
+  label: { fr: 'Les chiffres', ar: 'الأرقام' },
+  title: { fr: ['Web Lik', 'en chiffres.'], ar: ['Web Lik', 'بالأرقام.'] },
+  intro: {
+    fr: 'Quatre chiffres que l’on peut prouver. Aucun n’est arrondi.',
+    ar: 'أربعة أرقام يمكن إثباتها. لا تقريب ولا أرقام للاستعراض.',
+  },
+  items: [
+    {
+      figure: '3',
+      ltr: true,
+      label: { fr: 'Maquettes en ligne', ar: 'نماذج على الإنترنت' },
+      support: {
+        fr: 'Food Outlaws · Niya Parfum · Dar Jellaba',
+        ar: 'Food Outlaws · Niya Parfum · Dar Jellaba',
+      },
+    },
+    {
+      figure: '0',
+      ltr: true,
+      label: { fr: 'Logo, réseaux sociaux, pub', ar: 'شعارات، تواصل اجتماعي، إعلانات' },
+      support: { fr: 'On ne vend que des sites web', ar: 'نبيع مواقع ويب فقط' },
+    },
+    {
+      figure: 'FR · AR',
+      ltr: true,
+      label: { fr: 'Langues', ar: 'لغتان' },
+      support: {
+        fr: 'Français et arabe, RTL compris',
+        ar: 'الفرنسية والعربية، مع اتجاه من اليمين إلى اليسار',
+      },
+    },
+    {
+      figure: '100%',
+      ltr: true,
+      label: { fr: 'Sur mesure', ar: 'تصميم خاص' },
+      support: {
+        fr: 'Design et code écrits pour chaque projet',
+        ar: 'تصميم وكود يُكتبان لكل مشروع',
       },
     },
   ],
 };
 
 export const PROCESS = {
-  num: '03',
-  label: { fr: 'Comment ça marche', ar: 'كيف نعمل' },
-  title: { fr: 'Trois étapes, pas plus.', ar: 'ثلاث خطوات، لا أكثر.' },
+  num: '04',
+  label: { fr: 'La méthode', ar: 'طريقتنا' },
+  title: {
+    fr: ['Quatre étapes,', 'sans détour.'],
+    ar: ['أربع خطوات،', 'بلا تعقيد.'],
+  },
+  intro: {
+    fr: 'Du premier échange à la mise en ligne, vous savez toujours où en est votre site.',
+    ar: 'من أول حديث إلى الإطلاق، تعرفون دائماً أين وصل موقعكم.',
+  },
   steps: [
     {
       num: '01',
-      title: { fr: 'On parle de votre projet.', ar: 'نتحدث عن مشروعكم.' },
+      title: { fr: 'Brief', ar: 'الموجز' },
       text: {
-        fr: 'Par mail ou de vive voix : votre marque, ce que vous vendez, et à qui.',
-        ar: 'عبر البريد أو مباشرة: علامتكم، ما تبيعونه، ولمن.',
+        fr: 'On vous écoute : votre activité, vos clients, ce qui vous distingue. On fixe ensemble les pages, le contenu et les priorités.',
+        ar: 'نستمع إليكم: نشاطكم، زبائنكم، وما يميّزكم. نحدّد معاً الصفحات والمحتوى والأولويات.',
       },
     },
     {
       num: '02',
-      title: { fr: 'On construit une première version.', ar: 'نبني نسخة أولى.' },
+      title: { fr: 'Maquette', ar: 'التصميم' },
       text: {
-        fr: 'Vous voyez le site en vrai, sur votre téléphone, et vous nous dites ce qu’il faut changer.',
-        ar: 'ترون الموقع حقيقياً على هواتفكم، وتقولون لنا ما يجب تغييره.',
+        fr: 'On dessine la page d’accueil et les pages clés. Vous voyez le design sur votre téléphone avant qu’une ligne de code soit écrite.',
+        ar: 'نرسم الصفحة الرئيسية والصفحات الأساسية. ترون التصميم على هواتفكم قبل كتابة أي سطر كود.',
       },
     },
     {
       num: '03',
-      title: { fr: 'On livre, et on vous montre comment le gérer.', ar: 'نُطلق الموقع ونعلّمكم كيف تديرونه.' },
+      title: { fr: 'Développement', ar: 'التطوير' },
       text: {
-        fr: 'Le site passe en ligne. On vous explique comment modifier un prix, une photo, un texte.',
-        ar: 'ينطلق الموقع على الإنترنت. نشرح لكم كيف تغيّرون سعراً أو صورة أو نصاً.',
+        fr: 'On code le site : rapide, responsive, propre. Chaque texte, image et bouton est à sa place.',
+        ar: 'نبرمج الموقع: سريع، متجاوب، ونظيف. كل نص وصورة وزر في مكانه.',
+      },
+    },
+    {
+      num: '04',
+      title: { fr: 'Mise en ligne', ar: 'الإطلاق' },
+      text: {
+        fr: 'On branche le domaine, on vérifie les formulaires et on teste sur plusieurs appareils. Votre site est en ligne, et on vous montre comment le faire vivre.',
+        ar: 'نربط النطاق ونتحقق من الاستمارات ونختبر الموقع على عدة أجهزة. موقعكم على الإنترنت، ونشرح لكم كيف تديرونه.',
       },
     },
   ],
 };
 
 export const CONTACT = {
-  num: '04',
-  label: { fr: 'Contact', ar: 'تواصل معنا' },
-  titleA: { fr: 'Un site en tête ?', ar: 'لديكم موقع في بالكم؟' },
-  titleB: { fr: 'Écrivez-nous.', ar: 'راسلونا.' },
-  lead: {
-    fr: 'Dites-nous ce que vous vendez, et à qui. On vous répond par mail.',
-    ar: 'قولوا لنا ماذا تبيعون، ولمن. نجيبكم عبر البريد.',
+  num: '05',
+  label: { fr: 'Démarrer un projet', ar: 'ابدأ مشروعك' },
+  title: {
+    fr: ['Parlez-nous', 'de votre projet.'],
+    ar: ['حدّثونا', 'عن مشروعكم.'],
   },
-  note: {
-    fr: 'Pas de formulaire, pas de robot : ce lien ouvre votre boîte mail.',
-    ar: 'لا استمارة ولا روبوت: هذا الرابط يفتح بريدكم الإلكتروني.',
+  lead: {
+    fr: 'Dites-nous ce que vous vendez, à qui, et ce que vous attendez de votre site. On vous répond par e-mail.',
+    ar: 'قولوا لنا ماذا تبيعون، ولمن، وما تنتظرونه من موقعكم. نجيبكم عبر البريد الإلكتروني.',
   },
   mailAria: {
     fr: 'Écrire à Web Lik : contact@weblik.store',
     ar: 'راسلوا Web Lik على contact@weblik.store',
   },
+  directNote: { fr: 'Fès, Maroc · Réponse par e-mail', ar: 'فاس، المغرب · الجواب عبر البريد الإلكتروني' },
+  form: {
+    name: { fr: 'Nom complet', ar: 'الاسم الكامل' },
+    email: { fr: 'E-mail', ar: 'البريد الإلكتروني' },
+    type: { fr: 'Type de projet', ar: 'نوع المشروع' },
+    typePlaceholder: { fr: 'Choisir un type de projet', ar: 'اختاروا نوع المشروع' },
+    typeOptions: [
+      { opt: 'vitrine', value: 'Site vitrine', label: { fr: 'Site vitrine', ar: 'موقع تعريفي' } },
+      { opt: 'onepage', value: 'One-page', label: { fr: 'One-page', ar: 'صفحة واحدة' } },
+      { opt: 'refonte', value: 'Refonte de site', label: { fr: 'Refonte de site', ar: 'إعادة تصميم موقع' } },
+      {
+        opt: 'optimisation',
+        value: 'Optimisation (vitesse, mobile, SEO)',
+        label: { fr: 'Optimisation (vitesse, mobile, SEO)', ar: 'تحسين (السرعة، الهاتف، SEO)' },
+      },
+      { opt: 'autre', value: 'Autre', label: { fr: 'Autre / Je ne sais pas encore', ar: 'لا أعرف بعد' } },
+    ],
+    budget: { fr: 'Budget', ar: 'الميزانية' },
+    optional: { fr: '(optionnel)', ar: '(اختياري)' },
+    budgetPlaceholder: { fr: 'Choisir une fourchette', ar: 'اختاروا نطاق الميزانية' },
+    budgetOptions: [
+      { value: 'Moins de 5 000 DH', label: { fr: 'Moins de 5 000 DH', ar: 'أقل من 5 000 درهم' } },
+      { value: '5 000–10 000 DH', label: { fr: '5 000–10 000 DH', ar: '5 000–10 000 درهم' } },
+      { value: '10 000–20 000 DH', label: { fr: '10 000–20 000 DH', ar: '10 000–20 000 درهم' } },
+      { value: '20 000+ DH', label: { fr: '20 000+ DH', ar: 'أكثر من 20 000 درهم' } },
+    ],
+    desc: { fr: 'Description', ar: 'الوصف' },
+    descHint: {
+      fr: 'Ce que vous vendez, à qui, et ce que vous attendez du site.',
+      ar: 'ما الذي تبيعونه، ولمن، وما تنتظرونه من الموقع.',
+    },
+    submit: { fr: 'Envoyer le brief', ar: 'أرسل الطلب' },
+    legal: {
+      fr: 'En envoyant ce formulaire, vous acceptez que Web Lik vous réponde par e-mail au sujet de votre demande.',
+      ar: 'بإرسال هذه الاستمارة، توافقون على أن يتواصل معكم Web Lik عبر البريد الإلكتروني بخصوص طلبكم.',
+    },
+    status: {
+      fr: 'Merci. Votre logiciel de messagerie s’ouvre avec le brief pré-rempli. Si rien ne s’ouvre, écrivez-nous à contact@weblik.store.',
+      ar: 'شكراً. يُفتح الآن برنامج البريد لديكم مع الطلب جاهزاً. إذا لم يُفتح، راسلونا على contact@weblik.store.',
+    },
+    errors: {
+      name: { fr: 'Indiquez votre nom.', ar: 'اكتبوا اسمكم.' },
+      email: { fr: 'Indiquez une adresse e-mail valide.', ar: 'اكتبوا بريداً إلكترونياً صحيحاً.' },
+      type: { fr: 'Choisissez un type de projet.', ar: 'اختاروا نوع المشروع.' },
+      desc: {
+        fr: 'Décrivez votre projet en quelques mots (20 caractères minimum).',
+        ar: 'صِفوا مشروعكم في بضع كلمات (20 حرفاً على الأقل).',
+      },
+    },
+  },
 };
 
 export const FOOTER = {
-  country: { fr: 'Maroc', ar: 'المغرب' },
+  desc: {
+    fr: 'Agence de design web à Fès. Des sites vitrines, one-page et refontes, en français et en arabe.',
+    ar: 'وكالة تصميم مواقع في فاس. مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية.',
+  },
+  colServices: { fr: 'Services', ar: 'الخدمات' },
+  colAgency: { fr: 'Agence', ar: 'الوكالة' },
+  colContact: { fr: 'Contact', ar: 'تواصل' },
+  contactNote: { fr: 'Réponse par e-mail', ar: 'الجواب عبر البريد الإلكتروني' },
+  agencyLinks: [
+    { href: '#maquettes', label: { fr: 'Maquettes', ar: 'النماذج' } },
+    { href: '#services', label: { fr: "Ce qu'on fait", ar: 'خدماتنا' } },
+    { href: '#chiffres', label: { fr: 'Chiffres', ar: 'الأرقام' } },
+    { href: '#methode', label: { fr: 'Méthode', ar: 'طريقتنا' } },
+    { href: '#contact', label: { fr: 'Contact', ar: 'تواصل معنا' } },
+  ],
+  copyright: { fr: 'Tous droits réservés.', ar: 'جميع الحقوق محفوظة.' },
+  bottomRight: { fr: 'Fès · Maroc', ar: 'فاس · المغرب' },
 };

@@ -1,83 +1,120 @@
 /* ============================================================================
    WEB LIK — TOKENS
-   Nuit de Fès (indigo profond), papier os, un seul accent : le safran.
-   Titres : Bricolage Grotesque · Italique : Fraunces · Texte : Instrument Sans
-   Arabe : Cairo (titres), IBM Plex Sans Arabic (texte) · Labels : IBM Plex Mono
+   Identité éditoriale monochrome : blanc cassé, encre, un seul accent orange.
+   Titres et texte : Satoshi (Indian Type Foundry, licence libre Fontshare).
+   Labels, index, chiffres : JetBrains Mono (SIL OFL).
+   Arabe : Cairo (titres), IBM Plex Sans Arabic (texte).
+   Base 8 px pour tout espacement.
    ========================================================================== */
 
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/satoshi-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/satoshi-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/satoshi-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/satoshi-900.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  /* Couleurs — monde sombre */
-  --ink: #0c1322;
-  --ink-2: #111a2c;
-  --ink-3: #18233a;
-  --on-ink: #f4f0e8;
-  --on-ink-soft: rgba(244, 240, 232, 0.76);
-  --on-ink-muted: rgba(244, 240, 232, 0.6);
+  /* Couleurs de base */
+  --carbon: #0a0a0a;
+  --soft-white: #fafaf7;
+  --light-grey: #f1f1ed;
+  --neutral-grey: #d8d8d2;
+  --dark-grey: #686864;
+  --signal-orange: #ff5733;
+  --orange-hover: #ff7455;
+  --orange-ink: #c2350f; /* même accent, lisible sur fond clair */
 
-  /* Couleurs — bloc papier (contact, pied de page) */
-  --paper: #f2eee6;
-  --paper-2: #e6e1d6;
-  --on-paper: #10182a;
-  --on-paper-soft: #3d475d;
-  --on-paper-muted: #59627a;
-
-  /* Accent unique : le safran */
-  --safran: #ffb224;
-  --safran-hover: #ffc251;
-  --safran-deep: #8f5000; /* même accent, lisible sur papier */
-
-  /* Filets */
-  --line: rgba(244, 240, 232, 0.14);
-  --line-strong: rgba(244, 240, 232, 0.3);
-  --line-paper: rgba(16, 24, 42, 0.14);
-  --line-paper-strong: rgba(16, 24, 42, 0.32);
-
-  /* Sens du dégradé du motif zellige (retourné en RTL plus bas) */
-  --pattern-fade: to right;
+  /* Rôles (thème clair) */
+  --bg: var(--soft-white);
+  --surface: var(--light-grey);
+  --fg: var(--carbon);
+  --fg-muted: var(--dark-grey);
+  --rule: var(--neutral-grey);
+  --rule-soft: #e4e4df;
+  --control-bd: #8e8e88;
+  --accent: var(--signal-orange);
+  --accent-ink: var(--orange-ink);
+  --focus: var(--orange-ink);
 
   /* Typographie */
-  --font-display: 'Bricolage Grotesque Variable', 'Instrument Sans Variable', system-ui, sans-serif;
-  --font-serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Instrument Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'Courier New', monospace;
-  --font-ar-display: 'Cairo', 'IBM Plex Sans Arabic', 'Segoe UI', sans-serif;
-  --font-ar-sans: 'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', sans-serif;
+  --font-sans: 'Satoshi', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-ar-display: 'Cairo', 'IBM Plex Sans Arabic', 'Helvetica Neue', sans-serif;
+  --font-ar-sans: 'IBM Plex Sans Arabic', 'Cairo', 'Helvetica Neue', sans-serif;
 
-  --text-hero: clamp(2.4rem, 5.6vw + 0.9rem, 7rem);
-  --text-h2: clamp(2.125rem, 3.4vw + 1rem, 4.25rem);
-  --text-lead: clamp(1.0625rem, 0.9vw + 0.75rem, 1.25rem);
-  --text-label: 0.75rem;
+  --fs-display: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-h2: clamp(2rem, 4.4vw, 3.75rem);
+  --fs-h3: clamp(1.375rem, 2.2vw, 1.875rem);
+  --fs-lead: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.75rem;
 
-  /* Espacements — grille de 8 */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
-  --space-32: 8rem;
+  --lh-display: 0.95;
+  --lh-heading: 1.06;
+  --lh-body: 1.62;
+  --tr-display: -0.035em;
+  --tr-heading: -0.03em;
+  --tr-label: 0.16em;
 
-  --container: 1320px;
-  --gutter: clamp(1rem, 4vw, 2.5rem);
-  --section-pad: clamp(4.5rem, 8vw, 8rem);
-  --header-h: 64px;
+  /* Espacements (8 px, 4 px en demi-pas) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 5.5rem;
+  --s-10: 7.5rem;
 
-  /* Mouvement — personnalité Premium, retenue */
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --container: 1360px;
+  --gutter: clamp(1.25rem, 4.4vw, 3.5rem);
+  --section-y: clamp(4.5rem, 9vw, 8.75rem);
+  --header-h: 72px;
+
+  /* Filets et angles */
+  --bw: 1px;
+
+  /* Mouvement */
+  --dur-1: 150ms;
+  --dur-2: 250ms;
+  --dur-3: 400ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-[dir='rtl'] {
-  --pattern-fade: to left;
-}
-
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   :root {
     --header-h: 80px;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --container: 1480px;
   }
 }

@@ -1,25 +1,24 @@
 /* ============================================================================
    WEB LIK — APPLICATION (Vite · Vanilla JS · CSS)
-   Une page : hero, travaux (3 templates en ligne), services, étapes, contact.
-   FR par défaut, AR en RTL au choix (choix gardé en local).
-   Mouvement : fondu + montée au scroll, zoom léger sur les captures.
+   Une page : hero + collage des 3 maquettes, maquettes (01), services (02),
+   chiffres sur fond noir (03), méthode (04), contact noir avec formulaire (05),
+   pied de page. FR par défaut, AR en RTL au choix (choix gardé en local).
+   Mouvement : apparitions en fondu + montée au scroll, survols sur les lignes
+   et les boutons. Respecte prefers-reduced-motion.
    ========================================================================== */
 
-import '@fontsource-variable/bricolage-grotesque/index.css';
-import '@fontsource-variable/fraunces/full-italic.css';
-import '@fontsource-variable/instrument-sans/index.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/latin-500.css';
 import '@fontsource/cairo/arabic-700.css';
 import '@fontsource/cairo/arabic-900.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-500.css';
 import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
-import '@fontsource/ibm-plex-mono/latin-400.css';
-import '@fontsource/ibm-plex-mono/latin-500.css';
 import './tokens.css';
 import './style.css';
 
 import { initLang, getLang, setLang, t } from './lang.js';
-import { SITE, UI, HERO, WORKS, PROJECTS, SERVICES, PROCESS, CONTACT, FOOTER } from './data.js';
+import { SITE, UI, HERO, WORKS, PROJECTS, SERVICES, METRICS, PROCESS, CONTACT, FOOTER } from './data.js';
 
 initLang();
 
@@ -32,33 +31,12 @@ if (!reducedMotion.matches) document.documentElement.classList.add('has-motion')
    ========================================================================== */
 
 const ICON = {
-  star: '<svg class="star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1 13.76 7.75 19.78 4.22 16.25 10.24 23 12 16.25 13.76 19.78 19.78 13.76 16.25 12 23 10.24 16.25 4.22 19.78 7.75 13.76 1 12 7.75 10.24 4.22 4.22 10.24 7.75Z"/></svg>',
-  arrowDown:
-    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  arrowExt:
-    '<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  menu: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>',
+  ne: '<svg class="icon icon--ne" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M17 7H9M17 7v8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  e: '<svg class="icon icon--e" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  menu: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
   close:
-    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>',
+    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
 };
-
-/* Motif zellige : étoiles à 8 branches (khatam), pavé sans couture de 96 px */
-const ZELLIGE = `<svg class="zellige" aria-hidden="true" focusable="false">
-  <defs>
-    <pattern id="zellige" width="96" height="96" patternUnits="userSpaceOnUse">
-      <polygon class="zellige__star" points="48,18 52.75,36.54 69.21,26.79 59.46,43.25 78,48 59.46,52.75 69.21,69.21 52.75,59.46 48,78 43.25,59.46 26.79,69.21 36.54,52.75 18,48 36.54,43.25 26.79,26.79 43.25,36.54"/>
-      <polygon points="0,-30 4.75,-11.46 21.21,-21.21 11.46,-4.75 30,0 11.46,4.75 21.21,21.21 4.75,11.46 0,30 -4.75,11.46 -21.21,21.21 -11.46,4.75 -30,0 -11.46,-4.75 -21.21,-21.21 -4.75,-11.46"/>
-      <polygon points="96,-30 100.75,-11.46 117.21,-21.21 107.46,-4.75 126,0 107.46,4.75 117.21,21.21 100.75,11.46 96,30 91.25,11.46 74.79,21.21 84.54,4.75 66,0 84.54,-4.75 74.79,-21.21 91.25,-11.46"/>
-      <polygon points="0,66 4.75,84.54 21.21,74.79 11.46,91.25 30,96 11.46,100.75 21.21,117.21 4.75,107.46 0,126 -4.75,107.46 -21.21,117.21 -11.46,100.75 -30,96 -11.46,91.25 -21.21,74.79 -4.75,84.54"/>
-      <polygon points="96,66 100.75,84.54 117.21,74.79 107.46,91.25 126,96 107.46,100.75 117.21,117.21 100.75,107.46 96,126 91.25,107.46 74.79,117.21 84.54,100.75 66,96 84.54,91.25 74.79,74.79 91.25,84.54"/>
-      <polygon points="48,-7 55,0 48,7 41,0"/>
-      <polygon points="-7,48 0,55 7,48 0,41"/>
-      <polygon points="89,48 96,55 103,48 96,41"/>
-      <polygon points="48,89 55,96 48,103 41,96"/>
-    </pattern>
-  </defs>
-  <rect width="100%" height="100%" fill="url(#zellige)"/>
-</svg>`;
 
 /* ============================================================================
    OUTILS
@@ -71,118 +49,195 @@ function esc(value = '') {
   });
 }
 
-function label(num, text) {
-  return `<p class="label reveal">${
-    num ? `<span class="label__num" dir="ltr">${esc(num)}</span><span class="label__rule" aria-hidden="true"></span>` : ''
-  }<span>${esc(text)}</span></p>`;
+function titleLines(lines) {
+  return lines.map((line) => `<span class="ln">${esc(line)}</span>`).join('');
+}
+
+function label(text, delay = 0) {
+  return `<span class="label reveal" style="--d:${delay}ms"><span>${esc(text)}</span></span>`;
+}
+
+function sectionHead(s, id, delayBase = 0) {
+  return `
+    <div class="section-head">
+      <div class="section-head__title">
+        ${label(t(s.label), delayBase)}
+        <h2 id="${id}" class="reveal" style="--d:${delayBase + 60}ms">${titleLines(t(s.title))}</h2>
+      </div>
+      <div class="section-head__aside">
+        <span class="index reveal" style="--d:${delayBase + 100}ms" dir="ltr">${s.num}</span>
+        <p class="reveal" style="--d:${delayBase + 140}ms">${esc(t(s.intro))}</p>
+      </div>
+    </div>`;
 }
 
 /* ============================================================================
    BLOCS
    ========================================================================== */
 
-function renderHeader() {
+function renderLangGroup(modifier, compact) {
   const lang = getLang();
-  const nav = UI.nav.map((item) => `<a class="nav__link" href="${item.href}">${esc(t(item.label))}</a>`).join('');
-  const menuNav = UI.nav
-    .map((item) => `<a class="menu-mobile__link" href="${item.href}"><span>${esc(t(item.label))}</span>${ICON.arrowDown}</a>`)
+  const frLabel = compact ? 'FR' : esc(t(UI.langFr));
+  const arLabel = compact ? 'AR' : esc(t(UI.langAr));
+  return `
+    <div class="lang lang--${modifier}" role="group" aria-label="${esc(t(UI.langAria))}">
+      <button type="button" class="lang__btn" data-lang="fr" aria-pressed="${lang === 'fr'}" lang="fr">${frLabel}</button>
+      <span class="lang__sep" aria-hidden="true">/</span>
+      <button type="button" class="lang__btn" data-lang="ar" aria-pressed="${lang === 'ar'}" lang="ar">${arLabel}</button>
+    </div>`;
+}
+
+function renderMenuLinks() {
+  /* Ordre de la page : 01 Maquettes, 02 Services, 03 Chiffres, 04 Méthode, 05 Contact */
+  const [maquettes, services, methode, contact] = UI.nav;
+  return [
+    maquettes,
+    services,
+    { href: '#chiffres', label: { fr: 'Chiffres', ar: 'الأرقام' } },
+    methode,
+    contact,
+  ]
+    .map(
+      (item, i) => `
+      <li>
+        <a class="menu__link" href="${item.href}">
+          <span class="index" dir="ltr">0${i + 1}</span>
+          <span class="menu__name">${esc(t(item.label))}</span>
+          ${ICON.ne}
+        </a>
+      </li>`
+    )
+    .join('');
+}
+
+function renderHeader() {
+  const nav = UI.nav
+    .map((item) => `<li><a class="nav__link" href="${item.href}">${esc(t(item.label))}</a></li>`)
     .join('');
 
   return `
   <a class="skip" href="#contenu">${esc(t(UI.skip))}</a>
-  <header class="site-header" id="haut">
+  <header class="header" id="haut">
     <div class="container header__inner">
       <a class="brand" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-        ${ICON.star}<span class="brand__word" dir="ltr">WEB <span>LIK</span></span>
+        <span class="brand__word" dir="ltr">Web Lik</span><span class="brand__dot" aria-hidden="true"></span>
       </a>
-      <nav class="nav" aria-label="${esc(t(UI.navAria))}">${nav}</nav>
+      <nav class="nav" aria-label="${esc(t(UI.navAria))}">
+        <ul class="nav__list">${nav}</ul>
+      </nav>
       <div class="header__actions">
-        <div class="lang" role="group" aria-label="${esc(t(UI.langAria))}">
-          <button type="button" class="lang__btn" data-lang="fr" aria-pressed="${lang === 'fr'}" lang="fr">FR</button>
-          <button type="button" class="lang__btn" data-lang="ar" aria-pressed="${lang === 'ar'}" lang="ar">AR</button>
-        </div>
-        <a class="btn btn--ghost btn--sm header__cta" href="${SITE.mailto}">${esc(t(UI.cta))}</a>
-        <button type="button" class="menu-btn" data-menu aria-expanded="false" aria-controls="menu-mobile" aria-label="${esc(t(UI.menuOpen))}">${ICON.menu}</button>
+        ${renderLangGroup('header', true)}
+        <a class="btn btn--primary header__cta" href="#contact"><span>${esc(t(UI.cta))}</span>${ICON.ne}</a>
+        <button type="button" class="menu-btn" data-menu aria-expanded="false" aria-controls="menu" aria-label="${esc(t(UI.menuOpen))}">${ICON.menu}</button>
       </div>
     </div>
-    <div class="menu-mobile" id="menu-mobile" hidden>
-      <nav class="menu-mobile__nav container" aria-label="${esc(t(UI.menuAria))}">
-        ${menuNav}
-        <a class="menu-mobile__mail" href="${SITE.mailto}" dir="ltr">${SITE.email}</a>
+  </header>
+  <div class="menu" id="menu" hidden>
+    <div class="container menu__inner">
+      <nav class="menu__nav" aria-label="${esc(t(UI.menuAria))}">
+        <p class="label label--plain menu__label">${esc(t(UI.menuSections))}</p>
+        <ol class="menu__list">${renderMenuLinks()}</ol>
       </nav>
+      <div class="menu__foot">
+        ${renderLangGroup('menu', false)}
+        <a class="btn btn--primary" href="#contact" data-menu-link><span>${esc(t(UI.cta))}</span>${ICON.ne}</a>
+        <a class="menu__mail" href="${SITE.mailto}" dir="ltr">${SITE.email}</a>
+      </div>
     </div>
-  </header>`;
+  </div>`;
+}
+
+function renderStrip() {
+  return `
+  <div class="strip">
+    <div class="container strip__inner">
+      <span>${esc(t(UI.stripLeft))}</span>
+      <span>${esc(t(UI.stripRight))}</span>
+    </div>
+  </div>`;
+}
+
+function renderFrame(project, index, delay) {
+  const linkLabel = `${t(WORKS.link)} ${project.name} (${t(UI.newTab)})`;
+  const loading = index === 0 ? 'eager' : 'lazy';
+  const priority = index === 0 ? ' fetchpriority="high"' : '';
+  return `
+    <a class="frame frame--${index + 1} reveal" style="--d:${delay}ms" href="${project.url}" target="_blank" rel="noopener" aria-label="${esc(linkLabel)}">
+      <img src="${project.image}" width="1440" height="900" loading="${loading}" decoding="async"${priority} alt="${esc(t(project.alt))}">
+      <span class="frame__cap">${esc(t(project.cap))}</span>
+    </a>`;
 }
 
 function renderHero() {
-  const facts = HERO.facts.map((fact) => `<li>${ICON.star}<span>${esc(t(fact))}</span></li>`).join('');
+  const proof = HERO.proof
+    .map((item, i) => `${i ? '<span class="sep" aria-hidden="true"></span>' : ''}<span>${esc(t(item))}</span>`)
+    .join('');
+  const frames = PROJECTS.map((project, i) => renderFrame(project, i, 280 + i * 90)).join('');
+
   return `
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__pattern" aria-hidden="true">${ZELLIGE}</div>
-    <div class="container hero__inner">
-      <div class="hero__copy">
-        <p class="label reveal">${ICON.star}<span>${esc(t(HERO.label))}</span></p>
-        <h1 class="hero__title" id="hero-title">
-          <span class="hero__line reveal" style="--reveal-delay: 80ms">${esc(t(HERO.titleA))}</span>
-          <span class="hero__line hero__line--b reveal" style="--reveal-delay: 160ms"><em>${esc(t(HERO.titleB))}</em></span>
-        </h1>
-        <p class="hero__lead reveal" style="--reveal-delay: 240ms">${esc(t(HERO.lead))}</p>
-        <div class="hero__actions reveal" style="--reveal-delay: 320ms">
-          <a class="btn btn--primary" href="#travaux"><span>${esc(t(HERO.cta))}</span>${ICON.arrowDown}</a>
-          <a class="link-mail" href="${SITE.mailto}" dir="ltr">${SITE.email}</a>
+  <section class="section hero section--ruled" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__eyebrow">
+        ${label(t(HERO.label), 0)}
+        <span class="index hero__aside reveal" style="--d:80ms">${esc(t(HERO.aside))}</span>
+      </div>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <h1 class="display hero__title" id="hero-title">${t(HERO.title)
+            .map((line, i) => `<span class="ln reveal" style="--d:${60 + i * 80}ms">${esc(line)}</span>`)
+            .join('')}</h1>
+          <p class="lead reveal" style="--d:180ms">${esc(t(HERO.lead))}</p>
+          <div class="hero__actions reveal" style="--d:260ms">
+            <a class="btn btn--primary btn--lg" href="#contact"><span>${esc(t(HERO.ctaPrimary))}</span>${ICON.ne}</a>
+            <a class="btn btn--secondary btn--lg" href="#maquettes"><span>${esc(t(HERO.ctaSecondary))}</span>${ICON.e}</a>
+          </div>
+          <p class="hero__proof reveal" style="--d:340ms">${proof}</p>
+        </div>
+        <div class="montage" role="group" aria-label="${esc(t(HERO.montageAria))}">
+          ${frames}
+          <p class="montage__note reveal" style="--d:560ms"><span class="sq" aria-hidden="true"></span>${esc(t(HERO.montageNote))}</p>
         </div>
       </div>
-      <ul class="hero__facts reveal" style="--reveal-delay: 400ms">${facts}</ul>
     </div>
   </section>`;
 }
 
-function renderProject(project) {
-  /* Les puces sont du HTML statique de confiance (data.js) : <bdi> isole les noms latins en arabe */
+function renderWork(project, index) {
   const features = project.features.map((feature) => `<li>${t(feature)}</li>`).join('');
   const linkLabel = `${t(WORKS.link)} ${project.name} (${t(UI.newTab)})`;
   const headingId = `projet-${project.id}-nom`;
 
   return `
-  <article class="project" id="projet-${project.id}" aria-labelledby="${headingId}">
-    <header class="project__head reveal">
-      <span class="project__num" dir="ltr" aria-hidden="true">${project.num}</span>
-      <h3 class="project__name" id="${headingId}">${project.name}</h3>
-      <span class="project__tag">${ICON.star}<span>${esc(t(project.tag))}</span></span>
-      <p class="project__brand">${esc(t(project.brand))}</p>
-    </header>
-    <figure class="project__media reveal" style="--reveal-delay: 80ms">
-      <img src="${project.image}" width="1440" height="900" loading="lazy" decoding="async" alt="${esc(t(project.alt))}">
-    </figure>
-    <div class="project__body reveal" style="--reveal-delay: 140ms">
-      <p class="project__desc">${esc(t(project.desc))}</p>
-      <div class="project__side">
-        <ul class="project__features">${features}</ul>
-        <div class="project__cta">
-          <a class="project__link" href="${project.url}" target="_blank" rel="noopener" aria-label="${esc(linkLabel)}">
-            <span>${esc(t(WORKS.link))}</span>${ICON.arrowExt}
-          </a>
-          <span class="project__url" dir="ltr" aria-hidden="true">${project.display}</span>
-        </div>
+    <article class="work reveal" id="projet-${project.id}" aria-labelledby="${headingId}" style="--d:${(index % 3) * 60}ms">
+      <div class="work__media">
+        <img src="${project.image}" width="1440" height="900" loading="lazy" decoding="async" alt="${esc(t(project.alt))}">
       </div>
-    </div>
-  </article>`;
+      <div class="work__body">
+        <p class="work__meta">
+          <span class="work__num" dir="ltr">${project.num}</span>
+          <span class="sq" aria-hidden="true"></span>
+          <span>${esc(t(project.tag))}</span>
+        </p>
+        <h3 class="work__name" id="${headingId}">
+          <a href="${project.url}" target="_blank" rel="noopener" aria-label="${esc(linkLabel)}">${project.name}</a>
+        </h3>
+        <p class="work__brand">${esc(t(project.brand))}</p>
+        <p class="work__desc">${esc(t(project.desc))}</p>
+        <ul class="work__features">${features}</ul>
+        <p class="work__go" aria-hidden="true">
+          <span class="work__go-label">${esc(t(WORKS.link))}</span>${ICON.ne}
+          <span class="work__url" dir="ltr">${project.display}</span>
+        </p>
+      </div>
+    </article>`;
 }
 
 function renderWorks() {
   return `
-  <section class="section section--works" id="travaux" aria-labelledby="travaux-title">
+  <section class="section section--surface" id="maquettes" aria-labelledby="maquettes-title">
     <div class="container">
-      <header class="section-head">
-        ${label(WORKS.num, t(WORKS.label))}
-        <div class="section-head__row">
-          <h2 class="section-title reveal" id="travaux-title">${esc(t(WORKS.title))}</h2>
-          <p class="section-intro reveal" style="--reveal-delay: 100ms">${esc(t(WORKS.intro))}</p>
-        </div>
-      </header>
-      <div class="projects">
-        ${PROJECTS.map(renderProject).join('')}
-      </div>
+      ${sectionHead(WORKS, 'maquettes-title')}
+      <div class="works">${PROJECTS.map(renderWork).join('')}</div>
     </div>
   </section>`;
 }
@@ -190,26 +245,47 @@ function renderWorks() {
 function renderServices() {
   const items = SERVICES.items
     .map(
-      (item) => `
-      <article class="service reveal">
-        <span class="service__num" dir="ltr" aria-hidden="true">${item.num}</span>
-        <h3 class="service__title">${esc(t(item.title))}</h3>
-        <p class="service__text">${esc(t(item.text))}</p>
-      </article>`
+      (item, i) => `
+      <a class="service reveal" href="#contact" data-opt="${item.opt}" style="--d:${(i % 3) * 50}ms">
+        <span class="service__inner">
+          <span class="service__num" dir="ltr">${item.num}</span>
+          <span class="service__title">${esc(t(item.title))}</span>
+          <span class="service__meta">
+            <span class="service__desc">${esc(t(item.text))}</span>
+            <span class="service__tags">${esc(t(item.tags))}</span>
+          </span>
+          <span class="service__go"><span>${esc(t(SERVICES.go))}</span>${ICON.ne}</span>
+        </span>
+      </a>`
     )
     .join('');
 
   return `
-  <section class="section section--services" id="services" aria-labelledby="services-title">
+  <section class="section section--ruled" id="services" aria-labelledby="services-title">
     <div class="container">
-      <header class="section-head">
-        ${label(SERVICES.num, t(SERVICES.label))}
-        <div class="section-head__row">
-          <h2 class="section-title reveal" id="services-title">${esc(t(SERVICES.title))}</h2>
-          <p class="section-intro reveal" style="--reveal-delay: 100ms">${esc(t(SERVICES.intro))}</p>
-        </div>
-      </header>
-      <div class="services__grid">${items}</div>
+      ${sectionHead(SERVICES, 'services-title')}
+      <div class="services">${items}</div>
+    </div>
+  </section>`;
+}
+
+function renderMetrics() {
+  const items = METRICS.items
+    .map(
+      (item, i) => `
+      <div class="metric reveal" style="--d:${i * 70}ms">
+        <dt class="metric__figure" dir="ltr">${esc(item.figure)}</dt>
+        <dd class="metric__label">${esc(t(item.label))}</dd>
+        <dd class="metric__support">${esc(t(item.support))}</dd>
+      </div>`
+    )
+    .join('');
+
+  return `
+  <section class="section inverse" id="chiffres" aria-labelledby="chiffres-title">
+    <div class="container">
+      ${sectionHead(METRICS, 'chiffres-title')}
+      <dl class="metrics metrics--4">${items}</dl>
     </div>
   </section>`;
 }
@@ -217,9 +293,9 @@ function renderServices() {
 function renderProcess() {
   const steps = PROCESS.steps
     .map(
-      (step, index) => `
-      <li class="step reveal" style="--reveal-delay: ${index * 90}ms">
-        <span class="step__num" dir="ltr" aria-hidden="true">${step.num}</span>
+      (step, i) => `
+      <li class="step reveal" style="--d:${(i % 4) * 50}ms">
+        <span class="step__num" dir="ltr"><span class="sq" aria-hidden="true"></span>${step.num}</span>
         <h3 class="step__title">${esc(t(step.title))}</h3>
         <p class="step__text">${esc(t(step.text))}</p>
       </li>`
@@ -227,50 +303,134 @@ function renderProcess() {
     .join('');
 
   return `
-  <section class="section section--process" id="process" aria-labelledby="process-title">
+  <section class="section" id="methode" aria-labelledby="methode-title">
     <div class="container">
-      <header class="section-head">
-        ${label(PROCESS.num, t(PROCESS.label))}
-        <div class="section-head__row">
-          <h2 class="section-title reveal" id="process-title">${esc(t(PROCESS.title))}</h2>
-        </div>
-      </header>
-      <ol class="process__list">${steps}</ol>
+      ${sectionHead(PROCESS, 'methode-title')}
+      <ol class="steps">${steps}</ol>
     </div>
   </section>`;
 }
 
+function fieldError(id) {
+  return `<span class="field__error" id="${id}" role="alert"></span>`;
+}
+
 function renderContact() {
+  const f = CONTACT.form;
+  const typeOptions = f.typeOptions
+    .map((o) => `<option value="${o.opt}">${esc(t(o.label))}</option>`)
+    .join('');
+  const budgetOptions = f.budgetOptions
+    .map((o) => `<option value="${esc(o.value)}">${esc(t(o.label))}</option>`)
+    .join('');
+
   return `
-  <section class="contact" id="contact" aria-labelledby="contact-title">
+  <section class="section inverse contact" id="contact" aria-labelledby="contact-title">
     <div class="container">
-      ${label(CONTACT.num, t(CONTACT.label))}
-      <h2 class="contact__title reveal" id="contact-title" style="--reveal-delay: 60ms">
-        <span>${esc(t(CONTACT.titleA))}</span>
-        <em>${esc(t(CONTACT.titleB))}</em>
-      </h2>
-      <p class="contact__lead reveal" style="--reveal-delay: 120ms">${esc(t(CONTACT.lead))}</p>
-      <div class="contact__action reveal" style="--reveal-delay: 180ms">
-        <a class="contact__mail" href="${SITE.mailto}" aria-label="${esc(t(CONTACT.mailAria))}">
-          <span dir="ltr">${SITE.email}</span>${ICON.arrowExt}
-        </a>
-        <p class="contact__note">${esc(t(CONTACT.note))}</p>
+      <div class="formband">
+        <div class="formband__copy">
+          ${label(t(CONTACT.label), 0)}
+          <h2 id="contact-title" class="reveal" style="--d:60ms">${titleLines(t(CONTACT.title))}</h2>
+          <p class="lead reveal" style="--d:120ms">${esc(t(CONTACT.lead))}</p>
+          <div class="contact-direct reveal" style="--d:180ms">
+            <a class="contact-direct__link" href="${SITE.mailto}" aria-label="${esc(t(CONTACT.mailAria))}">
+              <span dir="ltr">${SITE.email}</span>${ICON.ne}
+            </a>
+            <p class="contact-direct__note"><span class="sq" aria-hidden="true"></span>${esc(t(CONTACT.directNote))}</p>
+          </div>
+        </div>
+
+        <form class="form reveal" id="brief-form" style="--d:140ms" novalidate>
+          <div class="form__row form__row--2">
+            <label class="field">
+              <span class="field__label">${esc(t(f.name))}</span>
+              <input name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+              ${fieldError('err-name')}
+            </label>
+            <label class="field">
+              <span class="field__label">${esc(t(f.email))}</span>
+              <input name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required aria-describedby="err-email">
+              ${fieldError('err-email')}
+            </label>
+          </div>
+          <div class="form__row form__row--2">
+            <label class="field">
+              <span class="field__label">${esc(t(f.type))}</span>
+              <select name="type" required aria-describedby="err-type">
+                <option value="">${esc(t(f.typePlaceholder))}</option>
+                ${typeOptions}
+              </select>
+              ${fieldError('err-type')}
+            </label>
+            <label class="field">
+              <span class="field__label">${esc(t(f.budget))} <i>${esc(t(f.optional))}</i></span>
+              <select name="budget">
+                <option value="">${esc(t(f.budgetPlaceholder))}</option>
+                ${budgetOptions}
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">${esc(t(f.desc))}</span>
+            <textarea name="message" rows="5" minlength="20" maxlength="2000" required aria-describedby="hint-desc err-desc"></textarea>
+            <span class="field__foot">
+              <span class="field__hint" id="hint-desc">${esc(t(f.descHint))}</span>
+              <span class="field__count" data-count dir="ltr" aria-hidden="true">0 / 2000</span>
+            </span>
+            ${fieldError('err-desc')}
+          </label>
+          <div class="form__hp" aria-hidden="true">
+            <label>Ne pas remplir <input name="fax" type="text" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <p class="form__status" data-status role="status" aria-live="polite" hidden></p>
+          <button class="btn btn--primary btn--lg btn--block" type="submit"><span>${esc(t(f.submit))}</span>${ICON.ne}</button>
+          <p class="form__legal">${esc(t(f.legal))}</p>
+        </form>
       </div>
     </div>
   </section>`;
 }
 
 function renderFooter() {
+  const serviceLinks = SERVICES.items
+    .map((item) => `<li><a href="#services" data-opt="${item.opt}">${esc(t(item.title))}</a></li>`)
+    .join('');
+  const agencyLinks = FOOTER.agencyLinks
+    .map((item) => `<li><a href="${item.href}">${esc(t(item.label))}</a></li>`)
+    .join('');
+
   return `
-  <footer class="site-footer">
+  <footer class="footer inverse">
     <div class="container">
-      <a class="footer__mark reveal" href="#haut" aria-label="${esc(t(UI.brandAria))}">
-        ${ICON.star}<span dir="ltr">WEB LIK</span>
-      </a>
-      <div class="footer__bar">
-        <a class="footer__mail" href="${SITE.mailto}" dir="ltr">${SITE.email}</a>
-        <span>${esc(t(FOOTER.country))}</span>
-        <span dir="ltr">© ${SITE.year} Web Lik</span>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="footer__mark" href="#haut" aria-label="${esc(t(UI.brandAria))}">
+            <span dir="ltr">Web Lik</span><span class="brand__dot" aria-hidden="true"></span>
+          </a>
+          <p class="footer__desc">${esc(t(FOOTER.desc))}</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h2>${esc(t(FOOTER.colServices))}</h2>
+            <ul>${serviceLinks}</ul>
+          </div>
+          <div class="footer__col">
+            <h2>${esc(t(FOOTER.colAgency))}</h2>
+            <ul>${agencyLinks}</ul>
+          </div>
+          <div class="footer__col">
+            <h2>${esc(t(FOOTER.colContact))}</h2>
+            <ul>
+              <li><a href="${SITE.mailto}" dir="ltr">${SITE.email}</a></li>
+              <li><span>${esc(t(FOOTER.bottomRight))}</span></li>
+              <li><span>${esc(t(FOOTER.contactNote))}</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span dir="auto">© ${SITE.year} Web Lik. ${esc(t(FOOTER.copyright))}</span>
+        <span>${esc(t(FOOTER.bottomRight))}</span>
       </div>
     </div>
   </footer>`;
@@ -281,6 +441,7 @@ function renderFooter() {
    ========================================================================== */
 
 let menuOpen = false;
+let observer = null;
 
 function render() {
   menuOpen = false;
@@ -288,38 +449,43 @@ function render() {
     observer.disconnect();
     observer = null;
   }
+  document.documentElement.classList.remove('menu-open');
   document.title = t(UI.title);
   const meta = document.querySelector('meta[name="description"]');
   if (meta) meta.setAttribute('content', t(UI.description));
 
-  root.innerHTML = `${renderHeader()}<main id="contenu">${renderHero()}${renderWorks()}${renderServices()}${renderProcess()}${renderContact()}</main>${renderFooter()}`;
+  root.innerHTML = `${renderHeader()}${renderStrip()}<main id="contenu">${renderHero()}${renderWorks()}${renderServices()}${renderMetrics()}${renderProcess()}${renderContact()}</main>${renderFooter()}`;
 
   syncHeader();
   setupReveal();
 }
 
 function syncHeader() {
-  const header = document.querySelector('.site-header');
-  if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
+  const header = document.querySelector('.header');
+  if (header) header.classList.toggle('is-stuck', window.scrollY > 8);
 }
 
 function setMenu(open, focusToggle = false) {
-  const header = document.querySelector('.site-header');
+  const header = document.querySelector('.header');
   const btn = header?.querySelector('[data-menu]');
-  const panel = header?.querySelector('#menu-mobile');
+  const panel = document.getElementById('menu');
   if (!btn || !panel) return;
 
   menuOpen = open;
   panel.hidden = !open;
   header.classList.toggle('is-open', open);
+  document.documentElement.classList.toggle('menu-open', open);
   btn.setAttribute('aria-expanded', String(open));
   btn.setAttribute('aria-label', t(open ? UI.menuClose : UI.menuOpen));
   btn.innerHTML = open ? ICON.close : ICON.menu;
-  if (open) syncHeader();
-  if (focusToggle) btn.focus();
-}
 
-let observer = null;
+  if (open) {
+    const first = panel.querySelector('a, button');
+    if (first) first.focus({ preventScroll: true });
+  } else if (focusToggle) {
+    btn.focus({ preventScroll: true });
+  }
+}
 
 function setupReveal() {
   const items = root.querySelectorAll('.reveal');
@@ -336,7 +502,7 @@ function setupReveal() {
         }
       });
     },
-    { rootMargin: '0px 0px -6% 0px', threshold: 0.05 }
+    { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
   );
 
   /* Ce qui est déjà dans le premier écran (hero, haut de page) entre tout
@@ -349,6 +515,82 @@ function setupReveal() {
       observer.observe(el);
     }
   });
+}
+
+/* ----------------------------------------------------------------------------
+   Formulaire : validation côté client, puis ouverture du logiciel de
+   messagerie avec le brief pré-rempli. Aucun serveur, aucune donnée stockée.
+   -------------------------------------------------------------------------- */
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function setError(field, message) {
+  const wrap = field.closest('.field');
+  if (!wrap) return;
+  const error = wrap.querySelector('.field__error');
+  wrap.classList.toggle('has-error', Boolean(message));
+  field.setAttribute('aria-invalid', message ? 'true' : 'false');
+  if (error) error.textContent = message || '';
+}
+
+function handleSubmit(form) {
+  const errs = CONTACT.form.errors;
+  const status = form.querySelector('[data-status]');
+  const name = form.elements.name;
+  const email = form.elements.email;
+  const type = form.elements.type;
+  const budget = form.elements.budget;
+  const message = form.elements.message;
+
+  if (status) {
+    status.hidden = true;
+    status.classList.remove('is-ok');
+  }
+
+  const problems = [];
+  const nameBad = name.value.trim().length < 2;
+  const emailBad = !EMAIL_RE.test(email.value.trim());
+  const typeBad = !type.value;
+  const msgBad = message.value.trim().length < 20;
+
+  setError(name, nameBad ? t(errs.name) : '');
+  setError(email, emailBad ? t(errs.email) : '');
+  setError(type, typeBad ? t(errs.type) : '');
+  setError(message, msgBad ? t(errs.desc) : '');
+  if (nameBad) problems.push(name);
+  if (emailBad) problems.push(email);
+  if (typeBad) problems.push(type);
+  if (msgBad) problems.push(message);
+
+  if (problems.length) {
+    problems[0].focus();
+    return;
+  }
+
+  const lines = [
+    `${t(CONTACT.form.name)}: ${name.value.trim()}`,
+    `${t(CONTACT.form.email)}: ${email.value.trim()}`,
+    `${t(CONTACT.form.type)}: ${type.options[type.selectedIndex].textContent}`,
+  ];
+  if (budget.value) lines.push(`${t(CONTACT.form.budget)}: ${budget.options[budget.selectedIndex].textContent}`);
+  lines.push('', message.value.trim());
+
+  const subject = `${t(UI.cta)} · ${type.options[type.selectedIndex].textContent}`;
+  const href = `${SITE.mailto}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+
+  if (status) {
+    status.textContent = t(CONTACT.form.status);
+    status.hidden = false;
+    status.classList.add('is-ok');
+  }
+  window.location.href = href;
+}
+
+function selectProjectType(opt) {
+  const select = document.querySelector('#brief-form select[name="type"]');
+  if (!select) return;
+  const match = Array.from(select.options).find((option) => option.value === opt);
+  if (match) select.value = opt;
 }
 
 document.addEventListener('click', (event) => {
@@ -371,9 +613,37 @@ document.addEventListener('click', (event) => {
     return;
   }
 
-  if (target.closest('.menu-mobile a')) {
+  const optLink = target.closest('[data-opt]');
+  if (optLink) selectProjectType(optLink.dataset.opt);
+
+  if (target.closest('.menu a')) {
     setMenu(false);
   }
+});
+
+document.addEventListener('submit', (event) => {
+  const form = event.target;
+  if (!(form instanceof HTMLFormElement) || form.id !== 'brief-form') return;
+  event.preventDefault();
+  handleSubmit(form);
+});
+
+document.addEventListener('input', (event) => {
+  const target = event.target;
+  if (!(target instanceof HTMLElement)) return;
+  const form = target.closest('#brief-form');
+  if (!form) return;
+  if (target.matches('[name="message"]')) {
+    const count = form.querySelector('[data-count]');
+    if (count) count.textContent = `${target.value.length} / 2000`;
+  }
+  if (target.getAttribute('aria-invalid') === 'true') setError(target, '');
+});
+
+document.addEventListener('change', (event) => {
+  const target = event.target;
+  if (!(target instanceof HTMLElement)) return;
+  if (target.closest('#brief-form') && target.getAttribute('aria-invalid') === 'true') setError(target, '');
 });
 
 document.addEventListener('keydown', (event) => {
@@ -381,8 +651,6 @@ document.addEventListener('keydown', (event) => {
 });
 
 window.addEventListener('scroll', syncHeader, { passive: true });
-window.addEventListener('resize', () => {
-  if (window.innerWidth >= 1024 && menuOpen) setMenu(false);
-});
+window.addEventListener('resize', syncHeader);
 
 render();
