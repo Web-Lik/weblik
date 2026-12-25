@@ -1,0 +1,253 @@
+(function(){const t=document.createElement("link").relList;if(t&&t.supports&&t.supports("modulepreload"))return;for(const i of document.querySelectorAll('link[rel="modulepreload"]'))n(i);new MutationObserver(i=>{for(const l of i)if(l.type==="childList")for(const u of l.addedNodes)u.tagName==="LINK"&&u.rel==="modulepreload"&&n(u)}).observe(document,{childList:!0,subtree:!0});function s(i){const l={};return i.integrity&&(l.integrity=i.integrity),i.referrerPolicy&&(l.referrerPolicy=i.referrerPolicy),i.crossOrigin==="use-credentials"?l.credentials="include":i.crossOrigin==="anonymous"?l.credentials="omit":l.credentials="same-origin",l}function n(i){if(i.ep)return;i.ep=!0;const l=s(i);fetch(i.href,l)}})();const T="weblik-lang";let f="fr";function U(){try{const e=localStorage.getItem(T);f=e==="fr"||e==="ar"?e:"fr"}catch{f="fr"}return W(),f}function J(){return f}function W(){const e=document.documentElement;e.lang=f,e.dir=f==="ar"?"rtl":"ltr"}function a(e){return e==null?"":typeof e=="string"?e:e[f]??e.fr??""}function V(e){if(e!=="ar"&&e!=="fr"||e===f)return!1;f=e;try{localStorage.setItem(T,f)}catch{}return W(),!0}const v={email:"contact@weblik.store",mailto:"mailto:contact@weblik.store",year:new Date().getFullYear()},o={title:{fr:"Web Lik · Agence de design web à Fès · Sites vitrines",ar:"Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية"},description:{fr:"Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Trois maquettes en ligne à visiter.",ar:"Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. ثلاث نماذج متاحة للزيارة."},skip:{fr:"Aller au contenu",ar:"انتقل إلى المحتوى"},brandAria:{fr:"Web Lik, retour en haut de page",ar:"Web Lik، العودة إلى أعلى الصفحة"},navAria:{fr:"Navigation principale",ar:"التنقل الرئيسي"},menuOpen:{fr:"Ouvrir le menu",ar:"فتح القائمة"},menuClose:{fr:"Fermer le menu",ar:"إغلاق القائمة"},menuAria:{fr:"Menu de navigation",ar:"قائمة التنقل"},menuSections:{fr:"Sections",ar:"الأقسام"},langAria:{fr:"Choisir la langue",ar:"اختيار اللغة"},langFr:{fr:"Français",ar:"الفرنسية"},langAr:{fr:"العربية",ar:"العربية"},cta:{fr:"Démarrer un projet",ar:"ابدأ مشروعك"},newTab:{fr:"nouvel onglet",ar:"نافذة جديدة"},stripLeft:{fr:"Fès · Maroc",ar:"فاس · المغرب"},stripRight:{fr:"Sites web uniquement",ar:"مواقع ويب فقط"},nav:[{href:"#maquettes",label:{fr:"Maquettes",ar:"النماذج"}},{href:"#services",label:{fr:"Ce qu'on fait",ar:"خدماتنا"}},{href:"#methode",label:{fr:"Méthode",ar:"طريقتنا"}},{href:"#contact",label:{fr:"Contact",ar:"تواصل معنا"}}]},p={label:{fr:"Agence web · Fès · Maroc",ar:"وكالة ويب · فاس · المغرب"},aside:{fr:"Trois maquettes en ligne",ar:"ثلاثة نماذج على الإنترنت"},title:{fr:["Des sites web","qui font vendre."],ar:["مواقع ويب","تجعل الزوار يشترون."]},lead:{fr:"Web Lik dessine et développe des sites vitrines pour les entreprises marocaines. Un design soigné, un code rapide, et un site qui donne envie de vous contacter.",ar:"تصمّم Web Lik وتطوّر مواقع تعريفية للمقاولات المغربية. تصميم متقن، كود سريع، وموقع يدفع الزائر إلى التواصل معكم."},ctaPrimary:{fr:"Démarrer un projet",ar:"ابدأ مشروعك"},ctaSecondary:{fr:"Voir les maquettes",ar:"شاهد النماذج"},proof:[{fr:"Sites vitrines",ar:"مواقع تعريفية"},{fr:"One-page",ar:"صفحة واحدة"},{fr:"Refonte",ar:"إعادة تصميم"}],montageAria:{fr:"Trois sites conçus par Web Lik",ar:"ثلاثة مواقع من تصميم Web Lik"},montageNote:{fr:"Sites de démonstration",ar:"مواقع تجريبية"}},w={num:"01",label:{fr:"Nos maquettes",ar:"نماذجنا"},title:{fr:["Trois sites en ligne,","à visiter."],ar:["ثلاثة مواقع على الإنترنت،","زوروها."]},intro:{fr:"Chaque maquette est un vrai site, en ligne aujourd’hui. Ouvrez-les sur votre téléphone : chaque lien mène au site réel, pas à une capture.",ar:"كل نموذج موقع حقيقي متاح الآن. افتحوه على هواتفكم: كل رابط يؤدي إلى الموقع نفسه، لا إلى صورة."},link:{fr:"Voir le site",ar:"زيارة الموقع"}},j=[{id:"food-outlaws",num:"01",name:"Food Outlaws",tag:{fr:"Restaurant",ar:"مطعم"},cap:{fr:"Site restaurant · Food Outlaws",ar:"موقع مطعم · Food Outlaws"},brand:{fr:"Restaurant street-food à Fès.",ar:"مطعم أكل شارع في فاس."},url:"https://food-outlaws.vercel.app",display:"food-outlaws.vercel.app",image:"./images/food-outlaws.jpg",alt:{fr:"Page d’accueil du site Food Outlaws : grand titre jaune sur fond noir, photo d’un burger et de frites, bouton « Commander sur WhatsApp ».",ar:"الصفحة الرئيسية لموقع Food Outlaws: عنوان أصفر كبير على خلفية سوداء، صورة برغر وبطاطس مقلية، وزر «الطلب عبر واتساب»."},desc:{fr:"Un site noir et jaune, à l’image du resto. La carte complète avec les prix en dirhams, les tacos de 450 g, les wraps et les sides. Le client choisit son équipe, El Bandido ou El Patron, puis sa commande part sur WhatsApp.",ar:"موقع أسود وأصفر على صورة المطعم: القائمة كاملة بأسعارها بالدرهم، تاكوس 450 غرام، الراب والبطاطس. يختار الزبون فريقه، El Bandido أو El Patron، ثم ينطلق طلبه عبر واتساب."},features:[{fr:"Carte complète, prix en dirhams",ar:"قائمة كاملة بأسعار بالدرهم"},{fr:"Duel <bdi>Team El Bandido</bdi> contre <bdi>Team El Patron</bdi>",ar:"مبارزة <bdi>Team El Bandido</bdi> ضد <bdi>Team El Patron</bdi>"},{fr:"Commande envoyée sur WhatsApp",ar:"الطلب يُرسل عبر واتساب"}]},{id:"niya-parfum",num:"02",name:"Niya Parfum",tag:{fr:"Parfumerie",ar:"عطور"},cap:{fr:"Site parfumerie · Niya Parfum",ar:"موقع عطور · Niya Parfum"},brand:{fr:"Maison de parfum artisanale à Meknès.",ar:"دار عطور تقليدية في مكناس."},url:"https://niya-parfum.vercel.app",display:"niya-parfum.vercel.app",image:"./images/niya-parfum.jpg",alt:{fr:"Page d’accueil du site Niya Parfum : fond crème, flacon de parfum ambré dans la lumière, titre « L’intention devient parfum. ».",ar:"الصفحة الرئيسية لموقع Niya Parfum: خلفية كريمية، قارورة عطر كهرمانية في الضوء، وعنوان «L’intention devient parfum.»"},desc:{fr:"Un site clair, en français et en arabe, pour des parfums composés à la main. On y découvre les parfums, on remplit son panier, on compose un coffret découverte, ou on réserve l’atelier de parfum personnalisé sur WhatsApp.",ar:"موقع هادئ بالفرنسية والعربية، لعطور تُركّب يدوياً. تتعرّفون على العطور، تملؤون السلة، تؤلّفون علبة اكتشاف، أو تحجزون ورشة العطر الخاص عبر واتساب."},features:[{fr:"Français et arabe, sens droite à gauche",ar:"بالفرنسية والعربية، من اليمين إلى اليسار"},{fr:"Panier et coffret découverte",ar:"سلة مشتريات وعلبة اكتشاف"},{fr:"Atelier personnalisé réservé sur WhatsApp",ar:"ورشة العطر الخاص تُحجز عبر واتساب"}]},{id:"dar-jellaba",num:"03",name:"Dar Jellaba",tag:{fr:"Mode",ar:"أزياء"},cap:{fr:"Site vitrine · Dar Jellaba",ar:"موقع تعريفي · Dar Jellaba"},brand:{fr:"Boutique de djellabas marocaines.",ar:"متجر جلابات مغربية."},url:"https://dar-jellaba.vercel.app",display:"dar-jellaba.vercel.app",image:"./images/dar-jellaba.jpg",alt:{fr:"Page d’accueil du site Dar Jellaba en arabe : femme en djellaba bleue sous une arche marocaine, grand titre blanc et or, bouton de commande WhatsApp.",ar:"الصفحة الرئيسية لموقع Dar Jellaba بالعربية: امرأة بجلابة زرقاء تحت قوس مغربي، عنوان كبير بالأبيض والذهبي، وزر للطلب عبر واتساب."},desc:{fr:"Une boutique en ligne à l’allure d’un magazine : de grandes photos, des produits avec leurs prix, et un bouton WhatsApp pour commander. Le site parle arabe (de droite à gauche) et français.",ar:"متجر إلكتروني بروح المجلة: صور كبيرة، ومنتجات بأسعارها، وزر واتساب للطلب. الموقع يتحدث العربية (من اليمين إلى اليسار) والفرنسية."},features:[{fr:"Arabe (droite à gauche) et français",ar:"بالعربية (من اليمين إلى اليسار) والفرنسية"},{fr:"Galerie produits avec prix",ar:"معرض منتجات مع الأسعار"},{fr:"Commande directe sur WhatsApp",ar:"الطلب مباشرة عبر واتساب"}]}],y={num:"02",label:{fr:"Ce qu'on fait",ar:"ما نقدّمه"},title:{fr:["Des sites web,","rien d'autre."],ar:["مواقع ويب،","لا شيء غيرها."]},intro:{fr:"Pas de logo, pas de réseaux sociaux, pas de publicité. On fait une seule chose, et on la fait bien : votre site.",ar:"لا شعارات، ولا إدارة لحسابات التواصل، ولا إعلانات. ننجز شيئاً واحداً ونتقنه: موقعكم."},go:{fr:"Parlons-en",ar:"لنتحدث عن مشروعكم"},items:[{num:"01",opt:"vitrine",title:{fr:"Site vitrine",ar:"موقع تعريفي"},text:{fr:"Votre activité, vos produits, votre adresse. Un site clair qui présente l’essentiel et met le visiteur sur la bonne route.",ar:"نشاطكم، منتجاتكم، عنوانكم. موقع واضح يعرض الأساسي ويوجّه الزائر إلى الخطوة التالية."},tags:{fr:"Présentation · Catalogue · Contact",ar:"تعريف · منتجات · تواصل"}},{num:"02",opt:"onepage",title:{fr:"One-page",ar:"صفحة واحدة"},text:{fr:"Une seule page, bien construite : promesse, services, preuves, contact. Idéale pour lancer une activité ou une offre précise.",ar:"صفحة واحدة مبنية بعناية: الوعد، الخدمات، الأدلة، والتواصل. مناسبة لإطلاق نشاط أو عرض محدد."},tags:{fr:"Une page · Sections claires · Contact",ar:"صفحة واحدة · أقسام واضحة · تواصل"}},{num:"03",opt:"refonte",title:{fr:"Refonte de site",ar:"إعادة تصميم الموقع"},text:{fr:"Votre site a vieilli ou rame ? On garde le contenu utile, on refait le design, la structure et le code.",ar:"موقعكم قديم أو بطيء؟ نحتفظ بالمحتوى المفيد ونعيد التصميم والبنية والكود."},tags:{fr:"Audit · Nouveau design · Migration",ar:"تشخيص · تصميم جديد · نقل"}},{num:"04",opt:"optimisation",title:{fr:"Responsive",ar:"تصميم متجاوب"},text:{fr:"Pensé d’abord pour le téléphone. Chaque page reste lisible, rapide et facile à utiliser sur mobile, tablette et ordinateur.",ar:"مصمّم للهاتف أولاً. كل صفحة تبقى واضحة وسريعة وسهلة الاستعمال على الهاتف واللوحة والحاسوب."},tags:{fr:"Mobile · Tablette · Bureau",ar:"هاتف · لوحة · حاسوب"}},{num:"05",opt:"optimisation",title:{fr:"Performance",ar:"الأداء"},text:{fr:"Pages légères, images optimisées, code propre. Le site s’ouvre vite, même avec une connexion moyenne.",ar:"صفحات خفيفة، صور محسّنة، كود نظيف. الموقع يفتح بسرعة حتى مع اتصال متوسط."},tags:{fr:"Vitesse · Images · Code",ar:"سرعة · صور · كود"}},{num:"06",opt:"optimisation",title:{fr:"SEO de base",ar:"أساسيات SEO"},text:{fr:"Titres, descriptions, structure propre et fiche Google. Les bases pour être trouvé quand on cherche votre nom ou votre ville.",ar:"عناوين، أوصاف، بنية سليمة وبطاقة Google. الأساسيات لتجدكم الناس عند البحث عن اسمكم أو مدينتكم."},tags:{fr:"Titres · Structure · Google",ar:"عناوين · بنية · Google"}}]},D={num:"03",label:{fr:"Les chiffres",ar:"الأرقام"},title:{fr:["Web Lik","en chiffres."],ar:["Web Lik","بالأرقام."]},intro:{fr:"Quatre chiffres que l’on peut prouver. Aucun n’est arrondi.",ar:"أربعة أرقام يمكن إثباتها. لا تقريب ولا أرقام للاستعراض."},items:[{figure:"3",ltr:!0,label:{fr:"Maquettes en ligne",ar:"نماذج على الإنترنت"},support:{fr:"Food Outlaws · Niya Parfum · Dar Jellaba",ar:"Food Outlaws · Niya Parfum · Dar Jellaba"}},{figure:"0",ltr:!0,label:{fr:"Logo, réseaux sociaux, pub",ar:"شعارات، تواصل اجتماعي، إعلانات"},support:{fr:"On ne vend que des sites web",ar:"نبيع مواقع ويب فقط"}},{figure:"FR · AR",ltr:!0,label:{fr:"Langues",ar:"لغتان"},support:{fr:"Français et arabe, RTL compris",ar:"الفرنسية والعربية، مع اتجاه من اليمين إلى اليسار"}},{figure:"100%",ltr:!0,label:{fr:"Sur mesure",ar:"تصميم خاص"},support:{fr:"Design et code écrits pour chaque projet",ar:"تصميم وكود يُكتبان لكل مشروع"}}]},R={num:"04",label:{fr:"La méthode",ar:"طريقتنا"},title:{fr:["Quatre étapes,","sans détour."],ar:["أربع خطوات،","بلا تعقيد."]},intro:{fr:"Du premier échange à la mise en ligne, vous savez toujours où en est votre site.",ar:"من أول حديث إلى الإطلاق، تعرفون دائماً أين وصل موقعكم."},steps:[{num:"01",title:{fr:"Brief",ar:"الموجز"},text:{fr:"On vous écoute : votre activité, vos clients, ce qui vous distingue. On fixe ensemble les pages, le contenu et les priorités.",ar:"نستمع إليكم: نشاطكم، زبائنكم، وما يميّزكم. نحدّد معاً الصفحات والمحتوى والأولويات."}},{num:"02",title:{fr:"Maquette",ar:"التصميم"},text:{fr:"On dessine la page d’accueil et les pages clés. Vous voyez le design sur votre téléphone avant qu’une ligne de code soit écrite.",ar:"نرسم الصفحة الرئيسية والصفحات الأساسية. ترون التصميم على هواتفكم قبل كتابة أي سطر كود."}},{num:"03",title:{fr:"Développement",ar:"التطوير"},text:{fr:"On code le site : rapide, responsive, propre. Chaque texte, image et bouton est à sa place.",ar:"نبرمج الموقع: سريع، متجاوب، ونظيف. كل نص وصورة وزر في مكانه."}},{num:"04",title:{fr:"Mise en ligne",ar:"الإطلاق"},text:{fr:"On branche le domaine, on vérifie les formulaires et on teste sur plusieurs appareils. Votre site est en ligne, et on vous montre comment le faire vivre.",ar:"نربط النطاق ونتحقق من الاستمارات ونختبر الموقع على عدة أجهزة. موقعكم على الإنترنت، ونشرح لكم كيف تديرونه."}}]},c={label:{fr:"Démarrer un projet",ar:"ابدأ مشروعك"},title:{fr:["Parlez-nous","de votre projet."],ar:["حدّثونا","عن مشروعكم."]},lead:{fr:"Dites-nous ce que vous vendez, à qui, et ce que vous attendez de votre site. On vous répond par e-mail.",ar:"قولوا لنا ماذا تبيعون، ولمن، وما تنتظرونه من موقعكم. نجيبكم عبر البريد الإلكتروني."},mailAria:{fr:"Écrire à Web Lik : contact@weblik.store",ar:"راسلوا Web Lik على contact@weblik.store"},directNote:{fr:"Fès, Maroc · Réponse par e-mail",ar:"فاس، المغرب · الجواب عبر البريد الإلكتروني"},form:{name:{fr:"Nom complet",ar:"الاسم الكامل"},email:{fr:"E-mail",ar:"البريد الإلكتروني"},type:{fr:"Type de projet",ar:"نوع المشروع"},typePlaceholder:{fr:"Choisir un type de projet",ar:"اختاروا نوع المشروع"},typeOptions:[{opt:"vitrine",value:"Site vitrine",label:{fr:"Site vitrine",ar:"موقع تعريفي"}},{opt:"onepage",value:"One-page",label:{fr:"One-page",ar:"صفحة واحدة"}},{opt:"refonte",value:"Refonte de site",label:{fr:"Refonte de site",ar:"إعادة تصميم موقع"}},{opt:"optimisation",value:"Optimisation (vitesse, mobile, SEO)",label:{fr:"Optimisation (vitesse, mobile, SEO)",ar:"تحسين (السرعة، الهاتف، SEO)"}},{opt:"autre",value:"Autre",label:{fr:"Autre / Je ne sais pas encore",ar:"لا أعرف بعد"}}],budget:{fr:"Budget",ar:"الميزانية"},optional:{fr:"(optionnel)",ar:"(اختياري)"},budgetPlaceholder:{fr:"Choisir une fourchette",ar:"اختاروا نطاق الميزانية"},budgetOptions:[{value:"Moins de 5 000 DH",label:{fr:"Moins de 5 000 DH",ar:"أقل من 5 000 درهم"}},{value:"5 000–10 000 DH",label:{fr:"5 000–10 000 DH",ar:"5 000–10 000 درهم"}},{value:"10 000–20 000 DH",label:{fr:"10 000–20 000 DH",ar:"10 000–20 000 درهم"}},{value:"20 000+ DH",label:{fr:"20 000+ DH",ar:"أكثر من 20 000 درهم"}}],desc:{fr:"Description",ar:"الوصف"},descHint:{fr:"Ce que vous vendez, à qui, et ce que vous attendez du site.",ar:"ما الذي تبيعونه، ولمن، وما تنتظرونه من الموقع."},submit:{fr:"Envoyer le brief",ar:"أرسل الطلب"},legal:{fr:"En envoyant ce formulaire, vous acceptez que Web Lik vous réponde par e-mail au sujet de votre demande.",ar:"بإرسال هذه الاستمارة، توافقون على أن يتواصل معكم Web Lik عبر البريد الإلكتروني بخصوص طلبكم."},status:{fr:"Merci. Votre logiciel de messagerie s’ouvre avec le brief pré-rempli. Si rien ne s’ouvre, écrivez-nous à contact@weblik.store.",ar:"شكراً. يُفتح الآن برنامج البريد لديكم مع الطلب جاهزاً. إذا لم يُفتح، راسلونا على contact@weblik.store."},errors:{name:{fr:"Indiquez votre nom.",ar:"اكتبوا اسمكم."},email:{fr:"Indiquez une adresse e-mail valide.",ar:"اكتبوا بريداً إلكترونياً صحيحاً."},type:{fr:"Choisissez un type de projet.",ar:"اختاروا نوع المشروع."},desc:{fr:"Décrivez votre projet en quelques mots (20 caractères minimum).",ar:"صِفوا مشروعكم في بضع كلمات (20 حرفاً على الأقل)."}}}},m={desc:{fr:"Agence de design web à Fès. Des sites vitrines, one-page et refontes, en français et en arabe.",ar:"وكالة تصميم مواقع في فاس. مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية."},colServices:{fr:"Services",ar:"الخدمات"},colAgency:{fr:"Agence",ar:"الوكالة"},colContact:{fr:"Contact",ar:"تواصل"},contactNote:{fr:"Réponse par e-mail",ar:"الجواب عبر البريد الإلكتروني"},agencyLinks:[{href:"#maquettes",label:{fr:"Maquettes",ar:"النماذج"}},{href:"#services",label:{fr:"Ce qu'on fait",ar:"خدماتنا"}},{href:"#chiffres",label:{fr:"Chiffres",ar:"الأرقام"}},{href:"#methode",label:{fr:"Méthode",ar:"طريقتنا"}},{href:"#contact",label:{fr:"Contact",ar:"تواصل معنا"}}],copyright:{fr:"Tous droits réservés.",ar:"جميع الحقوق محفوظة."},bottomRight:{fr:"Fès · Maroc",ar:"فاس · المغرب"}};U();const I=document.getElementById("app"),O=window.matchMedia("(prefers-reduced-motion: reduce)");O.matches||document.documentElement.classList.add("has-motion");const d={ne:'<svg class="icon icon--ne" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M17 7H9M17 7v8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',e:'<svg class="icon icon--e" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',menu:'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',close:'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'};function r(e=""){return String(e).replace(/[&<>"']/g,t=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[t])}function N(e){return e.map(t=>`<span class="ln">${r(t)}</span>`).join("")}function E(e,t=0){return`<span class="label reveal" style="--d:${t}ms"><span>${r(e)}</span></span>`}function k(e,t,s=0){return`
+    <div class="section-head">
+      <div class="section-head__title">
+        ${E(a(e.label),s)}
+        <h2 id="${t}" class="reveal" style="--d:${s+60}ms">${N(a(e.title))}</h2>
+      </div>
+      <div class="section-head__aside">
+        <span class="index reveal" style="--d:${s+100}ms" dir="ltr">${e.num}</span>
+        <p class="reveal" style="--d:${s+140}ms">${r(a(e.intro))}</p>
+      </div>
+    </div>`}function F(e,t){const s=J(),n=t?"FR":r(a(o.langFr)),i=t?"AR":r(a(o.langAr));return`
+    <div class="lang lang--${e}" role="group" aria-label="${r(a(o.langAria))}">
+      <button type="button" class="lang__btn" data-lang="fr" aria-pressed="${s==="fr"}" lang="fr">${n}</button>
+      <span class="lang__sep" aria-hidden="true">/</span>
+      <button type="button" class="lang__btn" data-lang="ar" aria-pressed="${s==="ar"}" lang="ar">${i}</button>
+    </div>`}function G(){const[e,t,s,n]=o.nav;return[e,t,{href:"#chiffres",label:{fr:"Chiffres",ar:"الأرقام"}},s,n].map((i,l)=>`
+      <li>
+        <a class="menu__link" href="${i.href}">
+          <span class="index" dir="ltr">0${l+1}</span>
+          <span class="menu__name">${r(a(i.label))}</span>
+          ${d.ne}
+        </a>
+      </li>`).join("")}function K(){const e=o.nav.map(t=>`<li><a class="nav__link" href="${t.href}">${r(a(t.label))}</a></li>`).join("");return`
+  <a class="skip" href="#contenu">${r(a(o.skip))}</a>
+  <header class="header" id="haut">
+    <div class="container header__inner">
+      <a class="brand" href="#" aria-label="${r(a(o.brandAria))}">
+        <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg-128.png" width="32" height="32" />
+        <span class="brand__word" dir="ltr">Web Lik</span>
+      </a>
+      <nav class="nav" aria-label="${r(a(o.navAria))}">
+        <ul class="nav__list">${e}</ul>
+      </nav>
+      <div class="header__actions">
+        ${F("header",!0)}
+        <a class="btn btn--primary header__cta" href="#contact"><span>${r(a(o.cta))}</span>${d.ne}</a>
+        <button type="button" class="menu-btn" data-menu aria-expanded="false" aria-controls="menu" aria-label="${r(a(o.menuOpen))}">${d.menu}</button>
+      </div>
+    </div>
+  </header>
+  <div class="menu" id="menu" hidden>
+    <div class="container menu__inner">
+      <nav class="menu__nav" aria-label="${r(a(o.menuAria))}">
+        <p class="label label--plain menu__label">${r(a(o.menuSections))}</p>
+        <ol class="menu__list">${G()}</ol>
+      </nav>
+      <div class="menu__foot">
+        ${F("menu",!1)}
+        <a class="btn btn--primary" href="#contact" data-menu-link><span>${r(a(o.cta))}</span>${d.ne}</a>
+        <a class="menu__mail" href="${v.mailto}" dir="ltr">${v.email}</a>
+      </div>
+    </div>
+  </div>`}function Y(){return`
+  <div class="strip">
+    <div class="container strip__inner">
+      <span>${r(a(o.stripLeft))}</span>
+      <span>${r(a(o.stripRight))}</span>
+    </div>
+  </div>`}function Q(e,t,s){const n=`${a(w.link)} ${e.name} (${a(o.newTab)})`,i=t===0?"eager":"lazy",l=t===0?' fetchpriority="high"':"";return`
+    <a class="frame frame--${t+1} reveal" style="--d:${s}ms" href="${e.url}" target="_blank" rel="noopener" aria-label="${r(n)}">
+      <img src="${e.image}" width="1440" height="900" loading="${i}" decoding="async"${l} alt="${r(a(e.alt))}">
+      <span class="frame__cap">${r(a(e.cap))}</span>
+    </a>`}function X(){const e=p.proof.map((s,n)=>`${n?'<span class="sep" aria-hidden="true"></span>':""}<span>${r(a(s))}</span>`).join(""),t=j.map((s,n)=>Q(s,n,280+n*90)).join("");return`
+  <section class="section hero section--ruled" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__eyebrow">
+        ${E(a(p.label),0)}
+        <span class="index hero__aside reveal" style="--d:80ms">${r(a(p.aside))}</span>
+      </div>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <h1 class="display hero__title" id="hero-title">${a(p.title).map((s,n)=>`<span class="ln reveal" style="--d:${60+n*80}ms">${r(s)}</span>`).join("")}</h1>
+          <p class="lead reveal" style="--d:180ms">${r(a(p.lead))}</p>
+          <div class="hero__actions reveal" style="--d:260ms">
+            <a class="btn btn--primary btn--lg" href="#contact"><span>${r(a(p.ctaPrimary))}</span>${d.ne}</a>
+            <a class="btn btn--secondary btn--lg" href="#maquettes"><span>${r(a(p.ctaSecondary))}</span>${d.e}</a>
+          </div>
+          <p class="hero__proof reveal" style="--d:340ms">${e}</p>
+        </div>
+        <div class="montage" role="group" aria-label="${r(a(p.montageAria))}">
+          ${t}
+          <p class="montage__note reveal" style="--d:560ms"><span class="sq" aria-hidden="true"></span>${r(a(p.montageNote))}</p>
+        </div>
+      </div>
+    </div>
+  </section>`}function Z(e,t){const s=e.features.map(l=>`<li>${a(l)}</li>`).join(""),n=`${a(w.link)} ${e.name} (${a(o.newTab)})`,i=`projet-${e.id}-nom`;return`
+    <article class="work reveal" id="projet-${e.id}" aria-labelledby="${i}" style="--d:${t%3*60}ms">
+      <div class="work__media">
+        <img src="${e.image}" width="1440" height="900" loading="lazy" decoding="async" alt="${r(a(e.alt))}">
+      </div>
+      <div class="work__body">
+        <p class="work__meta">
+          <span class="work__num" dir="ltr">${e.num}</span>
+          <span class="sq" aria-hidden="true"></span>
+          <span>${r(a(e.tag))}</span>
+        </p>
+        <h3 class="work__name" id="${i}">
+          <a href="${e.url}" target="_blank" rel="noopener" aria-label="${r(n)}">${e.name}</a>
+        </h3>
+        <p class="work__brand">${r(a(e.brand))}</p>
+        <p class="work__desc">${r(a(e.desc))}</p>
+        <ul class="work__features">${s}</ul>
+        <p class="work__go" aria-hidden="true">
+          <span class="work__go-label">${r(a(w.link))}</span>${d.ne}
+          <span class="work__url" dir="ltr">${e.display}</span>
+        </p>
+      </div>
+    </article>`}function ee(){return`
+  <section class="section section--surface" id="maquettes" aria-labelledby="maquettes-title">
+    <div class="container">
+      ${k(w,"maquettes-title")}
+      <div class="works">${j.map(Z).join("")}</div>
+    </div>
+  </section>`}function ae(){const e=y.items.map((t,s)=>`
+      <a class="service reveal" href="#contact" data-opt="${t.opt}" style="--d:${s%3*50}ms">
+        <span class="service__inner">
+          <span class="service__num" dir="ltr">${t.num}</span>
+          <span class="service__title">${r(a(t.title))}</span>
+          <span class="service__meta">
+            <span class="service__desc">${r(a(t.text))}</span>
+            <span class="service__tags">${r(a(t.tags))}</span>
+          </span>
+          <span class="service__go"><span>${r(a(y.go))}</span>${d.ne}</span>
+        </span>
+      </a>`).join("");return`
+  <section class="section section--ruled" id="services" aria-labelledby="services-title">
+    <div class="container">
+      ${k(y,"services-title")}
+      <div class="services">${e}</div>
+    </div>
+  </section>`}function te(){const e=D.items.map((t,s)=>`
+      <div class="metric reveal" style="--d:${s*70}ms">
+        <dt class="metric__figure" dir="ltr">${r(t.figure)}</dt>
+        <dd class="metric__label">${r(a(t.label))}</dd>
+        <dd class="metric__support">${r(a(t.support))}</dd>
+      </div>`).join("");return`
+  <section class="section inverse" id="chiffres" aria-labelledby="chiffres-title">
+    <div class="container">
+      ${k(D,"chiffres-title")}
+      <dl class="metrics metrics--4">${e}</dl>
+    </div>
+  </section>`}function re(){const e=R.steps.map((t,s)=>`
+      <li class="step reveal" style="--d:${s%4*50}ms">
+        <span class="step__num" dir="ltr"><span class="sq" aria-hidden="true"></span>${t.num}</span>
+        <h3 class="step__title">${r(a(t.title))}</h3>
+        <p class="step__text">${r(a(t.text))}</p>
+      </li>`).join("");return`
+  <section class="section" id="methode" aria-labelledby="methode-title">
+    <div class="container">
+      ${k(R,"methode-title")}
+      <ol class="steps">${e}</ol>
+    </div>
+  </section>`}function _(e){return`<span class="field__error" id="${e}" role="alert"></span>`}function se(){const e=c.form,t=e.typeOptions.map(n=>`<option value="${n.opt}">${r(a(n.label))}</option>`).join(""),s=e.budgetOptions.map(n=>`<option value="${r(n.value)}">${r(a(n.label))}</option>`).join("");return`
+  <section class="section inverse contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="formband">
+        <div class="formband__copy">
+          ${E(a(c.label),0)}
+          <h2 id="contact-title" class="reveal" style="--d:60ms">${N(a(c.title))}</h2>
+          <p class="lead reveal" style="--d:120ms">${r(a(c.lead))}</p>
+          <div class="contact-direct reveal" style="--d:180ms">
+            <a class="contact-direct__link" href="${v.mailto}" aria-label="${r(a(c.mailAria))}">
+              <span dir="ltr">${v.email}</span>${d.ne}
+            </a>
+            <p class="contact-direct__note"><span class="sq" aria-hidden="true"></span>${r(a(c.directNote))}</p>
+          </div>
+        </div>
+
+        <form class="form reveal" id="brief-form" style="--d:140ms" novalidate>
+          <div class="form__row form__row--2">
+            <label class="field">
+              <span class="field__label">${r(a(e.name))}</span>
+              <input name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+              ${_("err-name")}
+            </label>
+            <label class="field">
+              <span class="field__label">${r(a(e.email))}</span>
+              <input name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required aria-describedby="err-email">
+              ${_("err-email")}
+            </label>
+          </div>
+          <div class="form__row form__row--2">
+            <label class="field">
+              <span class="field__label">${r(a(e.type))}</span>
+              <select name="type" required aria-describedby="err-type">
+                <option value="">${r(a(e.typePlaceholder))}</option>
+                ${t}
+              </select>
+              ${_("err-type")}
+            </label>
+            <label class="field">
+              <span class="field__label">${r(a(e.budget))} <i>${r(a(e.optional))}</i></span>
+              <select name="budget">
+                <option value="">${r(a(e.budgetPlaceholder))}</option>
+                ${s}
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">${r(a(e.desc))}</span>
+            <textarea name="message" rows="5" minlength="20" maxlength="2000" required aria-describedby="hint-desc err-desc"></textarea>
+            <span class="field__foot">
+              <span class="field__hint" id="hint-desc">${r(a(e.descHint))}</span>
+              <span class="field__count" data-count dir="ltr" aria-hidden="true">0 / 2000</span>
+            </span>
+            ${_("err-desc")}
+          </label>
+          <div class="form__hp" aria-hidden="true">
+            <label>Ne pas remplir <input name="fax" type="text" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <p class="form__status" data-status role="status" aria-live="polite" hidden></p>
+          <button class="btn btn--primary btn--lg btn--block" type="submit"><span>${r(a(e.submit))}</span>${d.ne}</button>
+          <p class="form__legal">${r(a(e.legal))}</p>
+        </form>
+      </div>
+    </div>
+  </section>`}function ne(){const e=y.items.map(s=>`<li><a href="#services" data-opt="${s.opt}">${r(a(s.title))}</a></li>`).join(""),t=m.agencyLinks.map(s=>`<li><a href="${s.href}">${r(a(s.label))}</a></li>`).join("");return`
+  <footer class="footer inverse">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="footer__mark" href="#" aria-label="${r(a(o.brandAria))}">
+            <img class="logo" aria-hidden="true" focusable="false" src="/weblik-logo-nobg-128.png" width="40" height="40" />
+            <span dir="ltr">Web Lik</span>
+          </a>
+          <p class="footer__desc">${r(a(m.desc))}</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h2>${r(a(m.colServices))}</h2>
+            <ul>${e}</ul>
+          </div>
+          <div class="footer__col">
+            <h2>${r(a(m.colAgency))}</h2>
+            <ul>${t}</ul>
+          </div>
+          <div class="footer__col">
+            <h2>${r(a(m.colContact))}</h2>
+            <ul>
+              <li><a href="${v.mailto}" dir="ltr">${v.email}</a></li>
+              <li><span>${r(a(m.bottomRight))}</span></li>
+              <li><span>${r(a(m.contactNote))}</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span dir="auto">© ${v.year} Web Lik. ${r(a(m.copyright))}</span>
+        <span>${r(a(m.bottomRight))}</span>
+      </div>
+    </div>
+  </footer>`}let L=!1,h=null;function H(){L=!1,h&&(h.disconnect(),h=null),document.documentElement.classList.remove("menu-open"),document.title=a(o.title);const e=document.querySelector('meta[name="description"]');e&&e.setAttribute("content",a(o.description)),I.innerHTML=`${K()}${Y()}<main id="contenu">${X()}${ee()}${ae()}${te()}${re()}${se()}</main>${ne()}`,A(),ie()}function A(){const e=document.querySelector(".header");e&&e.classList.toggle("is-stuck",window.scrollY>8)}function S(e,t=!1){const s=document.querySelector(".header"),n=s==null?void 0:s.querySelector("[data-menu]"),i=document.getElementById("menu");if(!(!n||!i))if(L=e,i.hidden=!e,s.classList.toggle("is-open",e),document.documentElement.classList.toggle("menu-open",e),n.setAttribute("aria-expanded",String(e)),n.setAttribute("aria-label",a(e?o.menuClose:o.menuOpen)),n.innerHTML=e?d.close:d.menu,e){const l=i.querySelector("a, button");l&&l.focus({preventScroll:!0})}else t&&n.focus({preventScroll:!0})}function ie(){const e=I.querySelectorAll(".reveal");if(O.matches||!("IntersectionObserver"in window)){e.forEach(s=>s.classList.add("is-in"));return}h=new IntersectionObserver(s=>{s.forEach(n=>{n.isIntersecting&&(n.target.classList.add("is-in"),h.unobserve(n.target))})},{rootMargin:"0px 0px -8% 0px",threshold:.05});const t=window.innerHeight-8;e.forEach(s=>{s.getBoundingClientRect().top<t?requestAnimationFrame(()=>s.classList.add("is-in")):h.observe(s)})}const le=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;function g(e,t){const s=e.closest(".field");if(!s)return;const n=s.querySelector(".field__error");s.classList.toggle("has-error",!!t),e.setAttribute("aria-invalid",t?"true":"false"),n&&(n.textContent=t||"")}function oe(e){const t=c.form.errors,s=e.querySelector("[data-status]"),n=e.elements.name,i=e.elements.email,l=e.elements.type,u=e.elements.budget,$=e.elements.message;s&&(s.hidden=!0,s.classList.remove("is-ok"));const b=[],C=n.value.trim().length<2,M=!le.test(i.value.trim()),x=!l.value,P=$.value.trim().length<20;if(g(n,C?a(t.name):""),g(i,M?a(t.email):""),g(l,x?a(t.type):""),g($,P?a(t.desc):""),C&&b.push(n),M&&b.push(i),x&&b.push(l),P&&b.push($),b.length){b[0].focus();return}const q=[`${a(c.form.name)}: ${n.value.trim()}`,`${a(c.form.email)}: ${i.value.trim()}`,`${a(c.form.type)}: ${l.options[l.selectedIndex].textContent}`];u.value&&q.push(`${a(c.form.budget)}: ${u.options[u.selectedIndex].textContent}`),q.push("",$.value.trim());const z=`${a(o.cta)} · ${l.options[l.selectedIndex].textContent}`,B=`${v.mailto}?subject=${encodeURIComponent(z)}&body=${encodeURIComponent(q.join(`
+`))}`;s&&(s.textContent=a(c.form.status),s.hidden=!1,s.classList.add("is-ok")),window.location.href=B}function ce(e){const t=document.querySelector('#brief-form select[name="type"]');if(!t)return;Array.from(t.options).find(n=>n.value===e)&&(t.value=e)}document.addEventListener("click",e=>{const t=e.target instanceof Element?e.target:null;if(!t)return;const s=t.closest(".lang__btn");if(s){const l=s.dataset.lang;if(V(l)){H();const u=document.querySelector(`.lang__btn[data-lang="${l}"]`);u&&u.focus({preventScroll:!0})}return}if(t.closest("[data-menu]")){S(!L);return}const n=t.closest("[data-opt]");n&&ce(n.dataset.opt),t.closest(".menu a")&&S(!1),t.closest(".brand, .footer__mark")&&(e.preventDefault(),window.scrollTo({top:0,behavior:O.matches?"auto":"smooth"}))});document.addEventListener("submit",e=>{const t=e.target;!(t instanceof HTMLFormElement)||t.id!=="brief-form"||(e.preventDefault(),oe(t))});document.addEventListener("input",e=>{const t=e.target;if(!(t instanceof HTMLElement))return;const s=t.closest("#brief-form");if(s){if(t.matches('[name="message"]')){const n=s.querySelector("[data-count]");n&&(n.textContent=`${t.value.length} / 2000`)}t.getAttribute("aria-invalid")==="true"&&g(t,"")}});document.addEventListener("change",e=>{const t=e.target;t instanceof HTMLElement&&t.closest("#brief-form")&&t.getAttribute("aria-invalid")==="true"&&g(t,"")});document.addEventListener("keydown",e=>{e.key==="Escape"&&L&&S(!1,!0)});window.addEventListener("scroll",A,{passive:!0});window.addEventListener("resize",A);H();

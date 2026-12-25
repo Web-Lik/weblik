@@ -13,12 +13,12 @@ export const SITE = {
 
 export const UI = {
   title: {
-    fr: 'Web Lik · Agence de design web à Fès · Sites vitrines et one-page',
-    ar: 'Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية وصفحات واحدة',
+    fr: 'Web Lik · Agence de design web à Fès · Sites vitrines',
+    ar: 'Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية',
   },
   description: {
-    fr: 'Web Lik est une agence de design web à Fès. Sites vitrines, one-page et refontes, en français et en arabe. Trois maquettes sont en ligne : Food Outlaws, Niya Parfum et Dar Jellaba.',
-    ar: 'Web Lik وكالة تصميم مواقع في فاس. مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. ثلاث نماذج متاحة الآن: Food Outlaws وNiya Parfum وDar Jellaba.',
+    fr: 'Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Trois maquettes en ligne à visiter.',
+    ar: 'Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. ثلاث نماذج متاحة للزيارة.',
   },
   skip: { fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى' },
   brandAria: { fr: 'Web Lik, retour en haut de page', ar: 'Web Lik، العودة إلى أعلى الصفحة' },

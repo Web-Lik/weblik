@@ -1,0 +1,32 @@
+# Web Lik
+
+> Agence de design web à Fès, au Maroc. Sites vitrines, one-page et refontes, en français et en arabe.
+
+## L'agence
+
+- Nom : Web Lik
+- Lieu : Fès, Maroc
+- Site : https://weblik.store/
+- Contact : contact@weblik.store
+- Langues : français, arabe (sens droite à gauche)
+- Activité : sites web uniquement (pas de logo, pas de réseaux sociaux, pas de publicité)
+
+## Services
+
+- Site vitrine : présentation de l'activité, des produits et des coordonnées.
+- One-page : une seule page avec promesse, services, preuves et contact.
+- Refonte de site : nouveau design, nouvelle structure et nouveau code.
+- Optimisation : vitesse, mobile, SEO de base.
+
+## Maquettes en ligne
+
+- Food Outlaws, restaurant street-food à Fès : https://food-outlaws.vercel.app
+- Niya Parfum, parfumerie artisanale à Meknès : https://niya-parfum.vercel.app
+- Dar Jellaba, boutique de djellabas marocaines : https://dar-jellaba.vercel.app
+
+## Méthode
+
+1. Brief : activité, clients, pages et priorités.
+2. Maquette : design de la page d'accueil et des pages clés.
+3. Développement : code rapide, responsive et propre.
+4. Mise en ligne : domaine, formulaire et tests sur plusieurs appareils.
