@@ -1,9 +1,9 @@
 # Web Lik — Site de l'agence
 
 Page d'accueil de **Web Lik**, agence de design web à Fès. Le site présente
-l'agence, ses six services (sites web uniquement), sa méthode, et les trois
-maquettes en ligne : Food Outlaws, Niya Parfum et Dar Jellaba, chacune avec une
-vraie capture et un lien vers le site réel.
+l'agence, ses six services (sites web uniquement), sa méthode, et les quatre
+maquettes en ligne : Food Outlaws, Niya Parfum, Dar Jellaba et KORA CLUB, chacune
+avec une vraie capture et un lien vers le site réel.
 
 - Français par défaut, arabe (RTL) au choix, choix gardé en local (`localStorage`).
 - Vite 6 + JavaScript vanilla + CSS. Aucune dépendance de mouvement : apparitions

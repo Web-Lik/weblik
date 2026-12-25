@@ -1,6 +1,6 @@
 /* ============================================================================
    WEB LIK — APPLICATION (Vite · Vanilla JS · CSS)
-   Une page : hero + collage des 3 maquettes, maquettes (01), services (02),
+   Une page : hero + collage des 3 premières maquettes, maquettes (01), services (02),
    chiffres sur fond noir (03), méthode (04), contact noir avec formulaire (05),
    pied de page. FR par défaut, AR en RTL au choix (choix gardé en local).
    Mouvement : apparitions en fondu + montée au scroll, survols sur les lignes
@@ -175,7 +175,7 @@ function renderHero() {
   const proof = HERO.proof
     .map((item, i) => `${i ? '<span class="sep" aria-hidden="true"></span>' : ''}<span>${esc(t(item))}</span>`)
     .join('');
-  const frames = PROJECTS.map((project, i) => renderFrame(project, i, 280 + i * 90)).join('');
+  const frames = PROJECTS.slice(0, 3).map((project, i) => renderFrame(project, i, 280 + i * 90)).join('');
 
   return `
   <section class="section hero section--ruled" aria-labelledby="hero-title">
@@ -206,7 +206,7 @@ function renderHero() {
 }
 
 function renderWork(project, index) {
-  const features = project.features.map((feature) => `<li>${t(feature)}</li>`).join('');
+  const features = project.features.map((feature) => `<li><span>${t(feature)}</span></li>`).join('');
   const linkLabel = `${t(WORKS.link)} ${project.name} (${t(UI.newTab)})`;
   const headingId = `projet-${project.id}-nom`;
 

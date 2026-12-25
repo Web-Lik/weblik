@@ -17,8 +17,8 @@ export const UI = {
     ar: 'Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية',
   },
   description: {
-    fr: 'Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Trois maquettes en ligne à visiter.',
-    ar: 'Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. ثلاث نماذج متاحة للزيارة.',
+    fr: 'Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Quatre maquettes en ligne à visiter.',
+    ar: 'Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. أربعة نماذج متاحة للزيارة.',
   },
   skip: { fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى' },
   brandAria: { fr: 'Web Lik, retour en haut de page', ar: 'Web Lik، العودة إلى أعلى الصفحة' },
@@ -44,7 +44,7 @@ export const UI = {
 
 export const HERO = {
   label: { fr: 'Agence web · Fès · Maroc', ar: 'وكالة ويب · فاس · المغرب' },
-  aside: { fr: 'Trois maquettes en ligne', ar: 'ثلاثة نماذج على الإنترنت' },
+  aside: { fr: 'Quatre maquettes en ligne', ar: 'أربعة نماذج على الإنترنت' },
   title: {
     fr: ['Des sites web', 'qui font vendre.'],
     ar: ['مواقع ويب', 'تجعل الزوار يشترون.'],
@@ -68,8 +68,8 @@ export const WORKS = {
   num: '01',
   label: { fr: 'Nos maquettes', ar: 'نماذجنا' },
   title: {
-    fr: ['Trois sites en ligne,', 'à visiter.'],
-    ar: ['ثلاثة مواقع على الإنترنت،', 'زوروها.'],
+    fr: ['Quatre sites en ligne,', 'à visiter.'],
+    ar: ['أربعة مواقع على الإنترنت،', 'زوروها.'],
   },
   intro: {
     fr: 'Chaque maquette est un vrai site, en ligne aujourd’hui. Ouvrez-les sur votre téléphone : chaque lien mène au site réel, pas à une capture.',
@@ -156,6 +156,30 @@ export const PROJECTS = [
       { fr: 'Arabe (droite à gauche) et français', ar: 'بالعربية (من اليمين إلى اليسار) والفرنسية' },
       { fr: 'Galerie produits avec prix', ar: 'معرض منتجات مع الأسعار' },
       { fr: 'Commande directe sur WhatsApp', ar: 'الطلب مباشرة عبر واتساب' },
+    ],
+  },
+  {
+    id: 'kora-club',
+    num: '04',
+    name: 'KORA CLUB',
+    tag: { fr: 'Sport', ar: 'رياضة' },
+    cap: { fr: 'Site boutique · KORA CLUB', ar: 'موقع متجر · KORA CLUB' },
+    brand: { fr: 'Boutique de maillots de foot à Fès.', ar: 'متجر قمصان كرة القدم في فاس.' },
+    url: 'https://kora-club-web-lik.vercel.app',
+    display: 'kora-club-web-lik.vercel.app',
+    image: './images/kora-club.jpg',
+    alt: {
+      fr: 'Page d’accueil du site KORA CLUB : fond noir et vert citron, grand titre « DE 4 ANS À XXL », photos d’un enfant et d’un adulte en maillot vert citron.',
+      ar: 'الصفحة الرئيسية لموقع KORA CLUB: خلفية سوداء وأخضر ليموني، عنوان كبير «DE 4 ANS À XXL»، وصور طفل ورجل بملابس رياضية باللون الأخضر الليموني.',
+    },
+    desc: {
+      fr: 'Une boutique noire et vert citron pour les maillots de foot, de 4 ans à XXL.',
+      ar: 'متجر أسود وأخضر ليموني لقمصان كرة القدم، من 4 سنوات إلى XXL.',
+    },
+    features: [
+      { fr: 'Maillots où l’âge et la taille changent en fondu', ar: 'قمصان يتغيّر فيها السن والمقاس بتلاشي تدريجي' },
+      { fr: 'Fenêtre produit avec 5 modèles', ar: 'نافذة المنتج تعرض 5 نماذج' },
+      { fr: 'Français et arabe, sens droite à gauche', ar: 'بالفرنسية والعربية، من اليمين إلى اليسار' },
     ],
   },
 ];
@@ -246,12 +270,12 @@ export const METRICS = {
   },
   items: [
     {
-      figure: '3',
+      figure: '4',
       ltr: true,
       label: { fr: 'Maquettes en ligne', ar: 'نماذج على الإنترنت' },
       support: {
-        fr: 'Food Outlaws · Niya Parfum · Dar Jellaba',
-        ar: 'Food Outlaws · Niya Parfum · Dar Jellaba',
+        fr: 'Food Outlaws · Niya Parfum · Dar Jellaba · KORA CLUB',
+        ar: 'Food Outlaws · Niya Parfum · Dar Jellaba · KORA CLUB',
       },
     },
     {

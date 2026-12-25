@@ -23,6 +23,7 @@
 - Food Outlaws, restaurant street-food à Fès : https://food-outlaws.vercel.app
 - Niya Parfum, parfumerie artisanale à Meknès : https://niya-parfum.vercel.app
 - Dar Jellaba, boutique de djellabas marocaines : https://dar-jellaba.vercel.app
+- KORA CLUB, boutique de maillots de foot à Fès : https://kora-club-web-lik.vercel.app
 
 ## Méthode
 
