@@ -1,8 +1,8 @@
 # Web Lik — Site de l'agence
 
 Page d'accueil de **Web Lik**, agence de design web à Fès. Le site présente
-l'agence, ses six services (sites web uniquement), sa méthode, et les quatre
-maquettes en ligne : Food Outlaws, Niya Parfum, Dar Jellaba et KORA CLUB, chacune
+l'agence, ses six services (sites web uniquement), sa méthode, et les cinq
+maquettes en ligne : Food Outlaws, Niya Parfum, Dar Tin, KORA CLUB et Dar Jellaba, chacune
 avec une vraie capture et un lien vers le site réel.
 
 - Français par défaut, arabe (RTL) au choix, choix gardé en local (`localStorage`).
@@ -27,7 +27,7 @@ npm run preview   # http://127.0.0.1:4177
 ```
 index.html            coquille HTML (lang fr, dir ltr, titre, description, favicon)
 public/favicon.svg    carré encre, carré orange, W
-public/images/        captures réelles des 3 sites en ligne (1440 px, < 300 Ko)
+public/images/        captures réelles des 5 sites en ligne (1440 px, < 300 Ko)
 src/fonts/            Satoshi 400 / 500 / 700 / 900 (woff2, auto-hébergé)
 src/tokens.css        couleurs, polices, espacements (base 8 px), mouvement
 src/style.css         mise en page, RTL, arabe, responsive, mouvement réduit
@@ -51,7 +51,9 @@ arrondis, pas d'ombre, pas de dégradé décoratif. Détail complet dans
 | --- | --- | --- | --- |
 | 01 | Food Outlaws (restaurant street-food, Fès) | https://food-outlaws.vercel.app | `public/images/food-outlaws.jpg` |
 | 02 | Niya Parfum (parfumerie artisanale, Meknès) | https://niya-parfum.vercel.app | `public/images/niya-parfum.jpg` |
-| 03 | Dar Jellaba (boutique de djellabas) | https://dar-jellaba.vercel.app | `public/images/dar-jellaba.jpg` |
+| 03 | Dar Tin (atelier de poterie, Fès : tajine en grès émaillé) | https://dar-tin.vercel.app | `public/images/dar-tin.jpg` |
+| 04 | KORA CLUB (boutique de maillots de foot, Fès) | https://kora-club-web-lik.vercel.app | `public/images/kora-club.jpg` |
+| 05 | Dar Jellaba (boutique de djellabas) | https://dar-jellaba.vercel.app | `public/images/dar-jellaba.jpg` |
 
 Les captures ont été prises avec Chromium headless (1440 × 900, vue du hero), puis
 compressées en JPEG. Aucune image de stock, aucune image générée.

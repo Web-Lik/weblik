@@ -17,8 +17,8 @@ export const UI = {
     ar: 'Web Lik · وكالة تصميم مواقع في فاس · مواقع تعريفية',
   },
   description: {
-    fr: 'Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Quatre maquettes en ligne à visiter.',
-    ar: 'Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. أربعة نماذج متاحة للزيارة.',
+    fr: 'Web Lik, agence de design web à Fès : sites vitrines, one-page et refontes, en français et en arabe. Cinq maquettes en ligne à visiter.',
+    ar: 'Web Lik وكالة تصميم مواقع في فاس: مواقع تعريفية، صفحات واحدة وإعادة تصميم، بالفرنسية والعربية. خمسة نماذج متاحة للزيارة.',
   },
   skip: { fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى' },
   brandAria: { fr: 'Web Lik, retour en haut de page', ar: 'Web Lik، العودة إلى أعلى الصفحة' },
@@ -44,7 +44,7 @@ export const UI = {
 
 export const HERO = {
   label: { fr: 'Agence web · Fès · Maroc', ar: 'وكالة ويب · فاس · المغرب' },
-  aside: { fr: 'Quatre maquettes en ligne', ar: 'أربعة نماذج على الإنترنت' },
+  aside: { fr: 'Cinq maquettes en ligne', ar: 'خمسة نماذج على الإنترنت' },
   title: {
     fr: ['Des sites web', 'qui font vendre.'],
     ar: ['مواقع ويب', 'تجعل الزوار يشترون.'],
@@ -68,8 +68,8 @@ export const WORKS = {
   num: '01',
   label: { fr: 'Nos maquettes', ar: 'نماذجنا' },
   title: {
-    fr: ['Quatre sites en ligne,', 'à visiter.'],
-    ar: ['أربعة مواقع على الإنترنت،', 'زوروها.'],
+    fr: ['Cinq sites en ligne,', 'à visiter.'],
+    ar: ['خمسة مواقع على الإنترنت،', 'زوروها.'],
   },
   intro: {
     fr: 'Chaque maquette est un vrai site, en ligne aujourd’hui. Ouvrez-les sur votre téléphone : chaque lien mène au site réel, pas à une capture.',
@@ -133,29 +133,28 @@ export const PROJECTS = [
       { fr: 'Panier et coffret découverte', ar: 'سلة مشتريات وعلبة اكتشاف' },
       { fr: 'Atelier personnalisé réservé sur WhatsApp', ar: 'ورشة العطر الخاص تُحجز عبر واتساب' },
     ],
-  },
-  {
-    id: 'dar-jellaba',
+  },  {
+    id: 'dar-tin',
     num: '03',
-    name: 'Dar Jellaba',
-    tag: { fr: 'Mode', ar: 'أزياء' },
-    cap: { fr: 'Site vitrine · Dar Jellaba', ar: 'موقع تعريفي · Dar Jellaba' },
-    brand: { fr: 'Boutique de djellabas marocaines.', ar: 'متجر جلابات مغربية.' },
-    url: 'https://dar-jellaba.vercel.app',
-    display: 'dar-jellaba.vercel.app',
-    image: './images/dar-jellaba.jpg',
+    name: 'Dar Tin',
+    tag: { fr: 'Poterie', ar: 'خزف' },
+    cap: { fr: 'Site boutique · Dar Tin', ar: 'موقع متجر · Dar Tin' },
+    brand: { fr: 'Atelier de poterie à Fès : une seule pièce, la tajine en grès émaillé.', ar: 'ورشة خزف في فاس: قطعة واحدة، هي الطاجين من الخزف الحجري المطلي.' },
+    url: 'https://dar-tin.vercel.app',
+    display: 'dar-tin.vercel.app',
+    image: './images/dar-tin.jpg',
     alt: {
-      fr: 'Page d’accueil du site Dar Jellaba en arabe : femme en djellaba bleue sous une arche marocaine, grand titre blanc et or, bouton de commande WhatsApp.',
-      ar: 'الصفحة الرئيسية لموقع Dar Jellaba بالعربية: امرأة بجلابة زرقاء تحت قوس مغربي، عنوان كبير بالأبيض والذهبي، وزر للطلب عبر واتساب.',
+      fr: 'Page d’accueil du site Dar Tin : fond crème, grande tajine bleu de Fès sur un présentoir, titre « La tajine de Fès, en grès émaillé. », bouton « Commander sur WhatsApp ».',
+      ar: 'الصفحة الرئيسية لموقع Dar Tin: خلفية كريمية، طاجين أزرق من فاس كبير على حامل، عنوان «La tajine de Fès, en grès émaillé.»، وزر «Commander sur WhatsApp».',
     },
     desc: {
-      fr: 'Une boutique en ligne à l’allure d’un magazine : de grandes photos, des produits avec leurs prix, et un bouton WhatsApp pour commander. Le site parle arabe (de droite à gauche) et français.',
-      ar: 'متجر إلكتروني بروح المجلة: صور كبيرة، ومنتجات بأسعارها، وزر واتساب للطلب. الموقع يتحدث العربية (من اليمين إلى اليسار) والفرنسية.',
+      fr: 'Une boutique à défilement pour une seule pièce : la tajine en grès émaillé, tournée à la main à Fès, 690 DH, payée à la livraison en 48 h.',
+      ar: 'متجر يعتمد على التمرير لقطعة واحدة: الطاجين من الخزف الحجري المطلي، يُشكَّل باليد في فاس، بـ 690 درهم، يُدفع عند التوصيل خلال 48 ساعة.',
     },
     features: [
-      { fr: 'Arabe (droite à gauche) et français', ar: 'بالعربية (من اليمين إلى اليسار) والفرنسية' },
-      { fr: 'Galerie produits avec prix', ar: 'معرض منتجات مع الأسعار' },
-      { fr: 'Commande directe sur WhatsApp', ar: 'الطلب مباشرة عبر واتساب' },
+      { fr: 'Le couvercle se lève au défilement, trois tailles : 690, 790 et 890 DH', ar: 'يرتفع الغطاء مع التمرير، وثلاثة أحجام: 690 و790 و890 درهماً' },
+      { fr: 'Un seul lavis de couleur, puis le mur des quatre émaux', ar: 'لون واحد يكتسح الشاشة، ثم جدار الطلاءات الأربعة' },
+      { fr: 'Reçu imprimé et commande envoyée sur WhatsApp', ar: 'وصل يُطبع وطلب يُرسل عبر واتساب' },
     ],
   },
   {
@@ -182,6 +181,31 @@ export const PROJECTS = [
       { fr: 'Français et arabe, sens droite à gauche', ar: 'بالفرنسية والعربية، من اليمين إلى اليسار' },
     ],
   },
+  {
+    id: 'dar-jellaba',
+    num: '05',
+    name: 'Dar Jellaba',
+    tag: { fr: 'Mode', ar: 'أزياء' },
+    cap: { fr: 'Site vitrine · Dar Jellaba', ar: 'موقع تعريفي · Dar Jellaba' },
+    brand: { fr: 'Boutique de djellabas marocaines.', ar: 'متجر جلابات مغربية.' },
+    url: 'https://dar-jellaba.vercel.app',
+    display: 'dar-jellaba.vercel.app',
+    image: './images/dar-jellaba.jpg',
+    alt: {
+      fr: 'Page d’accueil du site Dar Jellaba en arabe : femme en djellaba bleue sous une arche marocaine, grand titre blanc et or, bouton de commande WhatsApp.',
+      ar: 'الصفحة الرئيسية لموقع Dar Jellaba بالعربية: امرأة بجلابة زرقاء تحت قوس مغربي، عنوان كبير بالأبيض والذهبي، وزر للطلب عبر واتساب.',
+    },
+    desc: {
+      fr: 'Une boutique en ligne à l’allure d’un magazine : de grandes photos, des produits avec leurs prix, et un bouton WhatsApp pour commander. Le site parle arabe (de droite à gauche) et français.',
+      ar: 'متجر إلكتروني بروح المجلة: صور كبيرة، ومنتجات بأسعارها، وزر واتساب للطلب. الموقع يتحدث العربية (من اليمين إلى اليسار) والفرنسية.',
+    },
+    features: [
+      { fr: 'Arabe (droite à gauche) et français', ar: 'بالعربية (من اليمين إلى اليسار) والفرنسية' },
+      { fr: 'Galerie produits avec prix', ar: 'معرض منتجات مع الأسعار' },
+      { fr: 'Commande directe sur WhatsApp', ar: 'الطلب مباشرة عبر واتساب' },
+    ],
+  },
+
 ];
 
 export const SERVICES = {
@@ -270,12 +294,12 @@ export const METRICS = {
   },
   items: [
     {
-      figure: '4',
+      figure: '5',
       ltr: true,
       label: { fr: 'Maquettes en ligne', ar: 'نماذج على الإنترنت' },
       support: {
-        fr: 'Food Outlaws · Niya Parfum · Dar Jellaba · KORA CLUB',
-        ar: 'Food Outlaws · Niya Parfum · Dar Jellaba · KORA CLUB',
+        fr: 'Food Outlaws · Niya Parfum · Dar Tin · KORA CLUB · Dar Jellaba',
+        ar: 'Food Outlaws · Niya Parfum · Dar Tin · KORA CLUB · Dar Jellaba',
       },
     },
     {
